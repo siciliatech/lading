@@ -32,7 +32,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/styles.css?v=16">
 
   <script src="https://t.contentsquare.net/uxa/5be54d9fbdab2.js" defer></script>
 </head>
@@ -43,20 +43,16 @@
   <!-- Nav -->
   <nav class="nav" aria-label="Navegación principal">
     <div class="nav-inner">
-      <a href="index.html" class="nav-logo" aria-label="Ir al inicio">
-        <img src="assets/img/full-logo.png" alt="Sicilia Labs" width="180" height="55">
-      </a>
+      <a href="#" class="nav-brand">sicilialabs<span class="nav-brand-ext">.tech</span></a>
 
       <div class="nav-links">
-        <a href="empresa.html" class="nav-link">Empresa</a>
         <a href="#soluciones" class="nav-link">Servicios</a>
-        <a href="#metodologia" class="nav-link">Metodología</a>
-        <a href="#casos-de-exito" class="nav-link">Casos de Éxito</a>
-        <a href="#equipo" class="nav-link">Equipo</a>
+        <a href="#casos-de-exito" class="nav-link">Proyectos</a>
+        <a href="#metodologia" class="nav-link">Cómo trabajamos</a>
         <a href="#contacto" class="nav-link">Contacto</a>
       </div>
 
-      <a href="https://calendly.com/gussiciliano/30min" class="nav-cta" target="_blank" rel="noopener noreferrer">Charlemos</a>
+      <a href="https://calendly.com/gussiciliano/30min" class="nav-cta nav-cta-top" target="_blank" rel="noopener noreferrer">Charlemos</a>
 
       <button class="nav-hamburger" aria-label="Abrir menú de navegación" aria-expanded="false">
         <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
@@ -68,13 +64,11 @@
     </div>
 
     <div class="nav-mobile" role="menu">
-      <a href="empresa.html" class="nav-link" role="menuitem">Empresa</a>
       <a href="#soluciones" class="nav-link" role="menuitem">Servicios</a>
-      <a href="#metodologia" class="nav-link" role="menuitem">Metodología</a>
-      <a href="#casos-de-exito" class="nav-link" role="menuitem">Casos de Éxito</a>
-      <a href="#equipo" class="nav-link" role="menuitem">Equipo</a>
+      <a href="#casos-de-exito" class="nav-link" role="menuitem">Proyectos</a>
+      <a href="#metodologia" class="nav-link" role="menuitem">Cómo trabajamos</a>
       <a href="#contacto" class="nav-link" role="menuitem">Contacto</a>
-      <a href="https://calendly.com/gussiciliano/30min" class="nav-cta" target="_blank" rel="noopener noreferrer">Charlemos</a>
+      <a href="https://calendly.com/gussiciliano/30min" class="nav-cta nav-cta-mobile" target="_blank" rel="noopener noreferrer">Charlemos</a>
     </div>
   </nav>
 
@@ -84,514 +78,808 @@
 
       <!-- Hero -->
       <section class="hero" aria-label="Hero">
+        <canvas id="hero-canvas" aria-hidden="true"></canvas>
         <div class="hero-inner">
-          <div class="hero-grid">
-            <div>
-              <div class="hero-badge" role="status">
-                <span class="hero-badge-dot" aria-hidden="true"></span>
-                <span class="hero-badge-text">Ingeniería y Arquitectura en IA</span>
+          <div class="hero-content">
+            <h1>Software a medida para <span class="hero-title-muted">tu empresa.</span></h1>
+            <p>Ordená tus ventas, controlá tu operación y automatizá tareas repetitivas con sistemas pensados para el día a día de tu negocio.</p>
+            <div class="hero-actions">
+              <a href="https://calendly.com/gussiciliano/30min" class="btn-primary" target="_blank" rel="noopener noreferrer">
+                Charlemos
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+              <a href="#casos-de-exito" class="btn-secondary">Ver proyectos</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Marquee: integraciones, tecnologías e IA -->
+<section class="marquee-section" aria-label="Integraciones, tecnologías e inteligencia artificial">
+  <div class="marquee-row marquee-row--left" style="--marquee-duration: 48s">
+    <div class="marquee-track">
+      <div class="marquee-group">
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-9 8.4 8.5 8.5 0 0 1-3.9-.9L3 21l1.9-5.1A8.38 8.38 0 0 1 4 11.5 8.5 8.5 0 0 1 12.5 3 8.38 8.38 0 0 1 21 11.5z"/><path d="M9 10c.5 1.5 2 3 4 3.5"/></svg><span>WhatsApp Business</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/><circle cx="17" cy="14.5" r="1"/></svg><span>Mercado Pago</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l1 14H5L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span>Mercado Libre</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9l1.5-5h13L20 9"/><path d="M4 9v11h16V9"/><path d="M4 9a2.5 2.5 0 0 0 4 0 2.5 2.5 0 0 0 4 0 2.5 2.5 0 0 0 4 0 2.5 2.5 0 0 0 4 0"/></svg><span>Tiendanube</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg><span>Google Workspace</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3z"/><path d="M9 8h6M9 12h6"/></svg><span>Facturación Electrónica</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 16v-5a5 5 0 0 1 10 0v5"/><rect x="4" y="16" width="16" height="5" rx="1.5"/><path d="M9 6.5L8 4M15 6.5L16 4"/><circle cx="9.5" cy="12" r=".6" fill="currentColor"/><circle cx="14.5" cy="12" r=".6" fill="currentColor"/></svg><span>Android</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4L5 19M12 4l7 15M8.5 14h7"/></svg><span>App Store</span></div>
+        <div class="marquee-item marquee-item--repeat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-9 8.4 8.5 8.5 0 0 1-3.9-.9L3 21l1.9-5.1A8.38 8.38 0 0 1 4 11.5 8.5 8.5 0 0 1 12.5 3 8.38 8.38 0 0 1 21 11.5z"/><path d="M9 10c.5 1.5 2 3 4 3.5"/></svg><span>WhatsApp Business</span></div>
+        <div class="marquee-item marquee-item--repeat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/><circle cx="17" cy="14.5" r="1"/></svg><span>Mercado Pago</span></div>
+        <div class="marquee-item marquee-item--repeat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l1 14H5L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span>Mercado Libre</span></div>
+        <div class="marquee-item marquee-item--repeat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9l1.5-5h13L20 9"/><path d="M4 9v11h16V9"/><path d="M4 9a2.5 2.5 0 0 0 4 0 2.5 2.5 0 0 0 4 0 2.5 2.5 0 0 0 4 0 2.5 2.5 0 0 0 4 0"/></svg><span>Tiendanube</span></div>
+        <div class="marquee-item marquee-item--repeat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg><span>Google Workspace</span></div>
+        <div class="marquee-item marquee-item--repeat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3z"/><path d="M9 8h6M9 12h6"/></svg><span>Facturación Electrónica</span></div>
+        <div class="marquee-item marquee-item--repeat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 16v-5a5 5 0 0 1 10 0v5"/><rect x="4" y="16" width="16" height="5" rx="1.5"/><path d="M9 6.5L8 4M15 6.5L16 4"/><circle cx="9.5" cy="12" r=".6" fill="currentColor"/><circle cx="14.5" cy="12" r=".6" fill="currentColor"/></svg><span>Android</span></div>
+        <div class="marquee-item marquee-item--repeat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4L5 19M12 4l7 15M8.5 14h7"/></svg><span>App Store</span></div>
+      </div>
+      <div class="marquee-group" aria-hidden="true">
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-9 8.4 8.5 8.5 0 0 1-3.9-.9L3 21l1.9-5.1A8.38 8.38 0 0 1 4 11.5 8.5 8.5 0 0 1 12.5 3 8.38 8.38 0 0 1 21 11.5z"/><path d="M9 10c.5 1.5 2 3 4 3.5"/></svg><span>WhatsApp Business</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/><circle cx="17" cy="14.5" r="1"/></svg><span>Mercado Pago</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l1 14H5L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span>Mercado Libre</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9l1.5-5h13L20 9"/><path d="M4 9v11h16V9"/><path d="M4 9a2.5 2.5 0 0 0 4 0 2.5 2.5 0 0 0 4 0 2.5 2.5 0 0 0 4 0 2.5 2.5 0 0 0 4 0"/></svg><span>Tiendanube</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg><span>Google Workspace</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3z"/><path d="M9 8h6M9 12h6"/></svg><span>Facturación Electrónica</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 16v-5a5 5 0 0 1 10 0v5"/><rect x="4" y="16" width="16" height="5" rx="1.5"/><path d="M9 6.5L8 4M15 6.5L16 4"/><circle cx="9.5" cy="12" r=".6" fill="currentColor"/><circle cx="14.5" cy="12" r=".6" fill="currentColor"/></svg><span>Android</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4L5 19M12 4l7 15M8.5 14h7"/></svg><span>App Store</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-9 8.4 8.5 8.5 0 0 1-3.9-.9L3 21l1.9-5.1A8.38 8.38 0 0 1 4 11.5 8.5 8.5 0 0 1 12.5 3 8.38 8.38 0 0 1 21 11.5z"/><path d="M9 10c.5 1.5 2 3 4 3.5"/></svg><span>WhatsApp Business</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/><circle cx="17" cy="14.5" r="1"/></svg><span>Mercado Pago</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l1 14H5L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span>Mercado Libre</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9l1.5-5h13L20 9"/><path d="M4 9v11h16V9"/><path d="M4 9a2.5 2.5 0 0 0 4 0 2.5 2.5 0 0 0 4 0 2.5 2.5 0 0 0 4 0 2.5 2.5 0 0 0 4 0"/></svg><span>Tiendanube</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg><span>Google Workspace</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3z"/><path d="M9 8h6M9 12h6"/></svg><span>Facturación Electrónica</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 16v-5a5 5 0 0 1 10 0v5"/><rect x="4" y="16" width="16" height="5" rx="1.5"/><path d="M9 6.5L8 4M15 6.5L16 4"/><circle cx="9.5" cy="12" r=".6" fill="currentColor"/><circle cx="14.5" cy="12" r=".6" fill="currentColor"/></svg><span>Android</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4L5 19M12 4l7 15M8.5 14h7"/></svg><span>App Store</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="marquee-row marquee-row--right" style="--marquee-duration: 54s">
+    <div class="marquee-track">
+      <div class="marquee-group">
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg><span>PostgreSQL</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="13" width="6" height="6" rx="1"/><rect x="11" y="13" width="6" height="6" rx="1"/><rect x="7" y="5" width="6" height="6" rx="1"/><rect x="19" y="13" width="2" height="6" rx=".5"/></svg><span>Docker</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9 16V8l7 8V8"/></svg><span>Next.js</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2"/><ellipse cx="12" cy="12" rx="9" ry="3.5"/><ellipse cx="12" cy="12" rx="9" ry="3.5" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.5" transform="rotate(120 12 12)"/></svg><span>React</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M7 9h4M9 9v7"/><path d="M14 12.5c0-.8.7-1.5 1.7-1.5s1.8.7 1.8 1.5S16.5 14 15.7 14s-1.7.7-1.7 1.5.8 1.5 1.8 1.5 1.7-.7 1.7-1.5"/></svg><span>TypeScript</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 4.3v8.6L12 20.2 4.5 15.9V7.3L12 3z"/><path d="M12 8v8"/></svg><span>Node.js</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c-3 0-4 1.3-4 3v2h8V6c0-1.7-1.3-3-4-3z"/><path d="M12 21c3 0 4-1.3 4-3v-2H8v2c0 1.7 1.3 3 4 3z"/><circle cx="10" cy="5.5" r=".6" fill="currentColor"/><circle cx="14" cy="18.5" r=".6" fill="currentColor"/></svg><span>Python</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10c2-3 4-4 6.5-4S14 8 16 9s3.5 1.5 5 0"/><path d="M3 16c2-3 4-4 6.5-4S14 14 16 15s3.5 1.5 5 0"/></svg><span>Tailwind CSS</span></div>
+        <div class="marquee-item marquee-item--repeat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg><span>PostgreSQL</span></div>
+        <div class="marquee-item marquee-item--repeat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="13" width="6" height="6" rx="1"/><rect x="11" y="13" width="6" height="6" rx="1"/><rect x="7" y="5" width="6" height="6" rx="1"/><rect x="19" y="13" width="2" height="6" rx=".5"/></svg><span>Docker</span></div>
+        <div class="marquee-item marquee-item--repeat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9 16V8l7 8V8"/></svg><span>Next.js</span></div>
+        <div class="marquee-item marquee-item--repeat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2"/><ellipse cx="12" cy="12" rx="9" ry="3.5"/><ellipse cx="12" cy="12" rx="9" ry="3.5" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.5" transform="rotate(120 12 12)"/></svg><span>React</span></div>
+        <div class="marquee-item marquee-item--repeat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M7 9h4M9 9v7"/><path d="M14 12.5c0-.8.7-1.5 1.7-1.5s1.8.7 1.8 1.5S16.5 14 15.7 14s-1.7.7-1.7 1.5.8 1.5 1.8 1.5 1.7-.7 1.7-1.5"/></svg><span>TypeScript</span></div>
+        <div class="marquee-item marquee-item--repeat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 4.3v8.6L12 20.2 4.5 15.9V7.3L12 3z"/><path d="M12 8v8"/></svg><span>Node.js</span></div>
+        <div class="marquee-item marquee-item--repeat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c-3 0-4 1.3-4 3v2h8V6c0-1.7-1.3-3-4-3z"/><path d="M12 21c3 0 4-1.3 4-3v-2H8v2c0 1.7 1.3 3 4 3z"/><circle cx="10" cy="5.5" r=".6" fill="currentColor"/><circle cx="14" cy="18.5" r=".6" fill="currentColor"/></svg><span>Python</span></div>
+        <div class="marquee-item marquee-item--repeat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10c2-3 4-4 6.5-4S14 8 16 9s3.5 1.5 5 0"/><path d="M3 16c2-3 4-4 6.5-4S14 14 16 15s3.5 1.5 5 0"/></svg><span>Tailwind CSS</span></div>
+      </div>
+      <div class="marquee-group" aria-hidden="true">
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg><span>PostgreSQL</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="13" width="6" height="6" rx="1"/><rect x="11" y="13" width="6" height="6" rx="1"/><rect x="7" y="5" width="6" height="6" rx="1"/><rect x="19" y="13" width="2" height="6" rx=".5"/></svg><span>Docker</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9 16V8l7 8V8"/></svg><span>Next.js</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2"/><ellipse cx="12" cy="12" rx="9" ry="3.5"/><ellipse cx="12" cy="12" rx="9" ry="3.5" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.5" transform="rotate(120 12 12)"/></svg><span>React</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M7 9h4M9 9v7"/><path d="M14 12.5c0-.8.7-1.5 1.7-1.5s1.8.7 1.8 1.5S16.5 14 15.7 14s-1.7.7-1.7 1.5.8 1.5 1.8 1.5 1.7-.7 1.7-1.5"/></svg><span>TypeScript</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 4.3v8.6L12 20.2 4.5 15.9V7.3L12 3z"/><path d="M12 8v8"/></svg><span>Node.js</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c-3 0-4 1.3-4 3v2h8V6c0-1.7-1.3-3-4-3z"/><path d="M12 21c3 0 4-1.3 4-3v-2H8v2c0 1.7 1.3 3 4 3z"/><circle cx="10" cy="5.5" r=".6" fill="currentColor"/><circle cx="14" cy="18.5" r=".6" fill="currentColor"/></svg><span>Python</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10c2-3 4-4 6.5-4S14 8 16 9s3.5 1.5 5 0"/><path d="M3 16c2-3 4-4 6.5-4S14 14 16 15s3.5 1.5 5 0"/></svg><span>Tailwind CSS</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg><span>PostgreSQL</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="13" width="6" height="6" rx="1"/><rect x="11" y="13" width="6" height="6" rx="1"/><rect x="7" y="5" width="6" height="6" rx="1"/><rect x="19" y="13" width="2" height="6" rx=".5"/></svg><span>Docker</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9 16V8l7 8V8"/></svg><span>Next.js</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2"/><ellipse cx="12" cy="12" rx="9" ry="3.5"/><ellipse cx="12" cy="12" rx="9" ry="3.5" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.5" transform="rotate(120 12 12)"/></svg><span>React</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M7 9h4M9 9v7"/><path d="M14 12.5c0-.8.7-1.5 1.7-1.5s1.8.7 1.8 1.5S16.5 14 15.7 14s-1.7.7-1.7 1.5.8 1.5 1.8 1.5 1.7-.7 1.7-1.5"/></svg><span>TypeScript</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 4.3v8.6L12 20.2 4.5 15.9V7.3L12 3z"/><path d="M12 8v8"/></svg><span>Node.js</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c-3 0-4 1.3-4 3v2h8V6c0-1.7-1.3-3-4-3z"/><path d="M12 21c3 0 4-1.3 4-3v-2H8v2c0 1.7 1.3 3 4 3z"/><circle cx="10" cy="5.5" r=".6" fill="currentColor"/><circle cx="14" cy="18.5" r=".6" fill="currentColor"/></svg><span>Python</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10c2-3 4-4 6.5-4S14 8 16 9s3.5 1.5 5 0"/><path d="M3 16c2-3 4-4 6.5-4S14 14 16 15s3.5 1.5 5 0"/></svg><span>Tailwind CSS</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="marquee-row marquee-row--left" style="--marquee-duration: 52s">
+    <div class="marquee-track">
+      <div class="marquee-group">
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 4v10l-7 4-7-4V7l7-4z"/><path d="M12 8l3.5 2v4L12 16l-3.5-2v-4L12 8z"/></svg><span>OpenAI</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4"/></svg><span>Claude</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c.7 5.3 4 9.3 10 10-6 .7-9.3 4.7-10 10-.7-5.3-4-9.3-10-10 6-.7 9.3-4.7 10-10z"/></svg><span>Gemini</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 8.5c-1.7 0-3 1.3-3 3s1.3 3 3 3c2.5 0 3.5-3 3.5-3s1-3 3.5-3c1.7 0 3 1.3 3 3s-1.3 3-3 3c-2.5 0-3.5-3-3.5-3s-1-3-3.5-3z"/></svg><span>Meta Llama</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg><span>Groq</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7L11.5 7"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3A4 4 0 0 0 11 18.7L12.5 17"/></svg><span>LangChain</span></div>
+        <div class="marquee-item marquee-item--repeat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 4v10l-7 4-7-4V7l7-4z"/><path d="M12 8l3.5 2v4L12 16l-3.5-2v-4L12 8z"/></svg><span>OpenAI</span></div>
+        <div class="marquee-item marquee-item--repeat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4"/></svg><span>Claude</span></div>
+        <div class="marquee-item marquee-item--repeat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c.7 5.3 4 9.3 10 10-6 .7-9.3 4.7-10 10-.7-5.3-4-9.3-10-10 6-.7 9.3-4.7 10-10z"/></svg><span>Gemini</span></div>
+        <div class="marquee-item marquee-item--repeat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 8.5c-1.7 0-3 1.3-3 3s1.3 3 3 3c2.5 0 3.5-3 3.5-3s1-3 3.5-3c1.7 0 3 1.3 3 3s-1.3 3-3 3c-2.5 0-3.5-3-3.5-3s-1-3-3.5-3z"/></svg><span>Meta Llama</span></div>
+        <div class="marquee-item marquee-item--repeat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg><span>Groq</span></div>
+        <div class="marquee-item marquee-item--repeat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7L11.5 7"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3A4 4 0 0 0 11 18.7L12.5 17"/></svg><span>LangChain</span></div>
+        <div class="marquee-item marquee-item--repeat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 4v10l-7 4-7-4V7l7-4z"/><path d="M12 8l3.5 2v4L12 16l-3.5-2v-4L12 8z"/></svg><span>OpenAI</span></div>
+        <div class="marquee-item marquee-item--repeat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4"/></svg><span>Claude</span></div>
+        <div class="marquee-item marquee-item--repeat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c.7 5.3 4 9.3 10 10-6 .7-9.3 4.7-10 10-.7-5.3-4-9.3-10-10 6-.7 9.3-4.7 10-10z"/></svg><span>Gemini</span></div>
+        <div class="marquee-item marquee-item--repeat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 8.5c-1.7 0-3 1.3-3 3s1.3 3 3 3c2.5 0 3.5-3 3.5-3s1-3 3.5-3c1.7 0 3 1.3 3 3s-1.3 3-3 3c-2.5 0-3.5-3-3.5-3s-1-3-3.5-3z"/></svg><span>Meta Llama</span></div>
+        <div class="marquee-item marquee-item--repeat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg><span>Groq</span></div>
+        <div class="marquee-item marquee-item--repeat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7L11.5 7"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3A4 4 0 0 0 11 18.7L12.5 17"/></svg><span>LangChain</span></div>
+      </div>
+      <div class="marquee-group" aria-hidden="true">
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 4v10l-7 4-7-4V7l7-4z"/><path d="M12 8l3.5 2v4L12 16l-3.5-2v-4L12 8z"/></svg><span>OpenAI</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4"/></svg><span>Claude</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c.7 5.3 4 9.3 10 10-6 .7-9.3 4.7-10 10-.7-5.3-4-9.3-10-10 6-.7 9.3-4.7 10-10z"/></svg><span>Gemini</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 8.5c-1.7 0-3 1.3-3 3s1.3 3 3 3c2.5 0 3.5-3 3.5-3s1-3 3.5-3c1.7 0 3 1.3 3 3s-1.3 3-3 3c-2.5 0-3.5-3-3.5-3s-1-3-3.5-3z"/></svg><span>Meta Llama</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg><span>Groq</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7L11.5 7"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3A4 4 0 0 0 11 18.7L12.5 17"/></svg><span>LangChain</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 4v10l-7 4-7-4V7l7-4z"/><path d="M12 8l3.5 2v4L12 16l-3.5-2v-4L12 8z"/></svg><span>OpenAI</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4"/></svg><span>Claude</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c.7 5.3 4 9.3 10 10-6 .7-9.3 4.7-10 10-.7-5.3-4-9.3-10-10 6-.7 9.3-4.7 10-10z"/></svg><span>Gemini</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 8.5c-1.7 0-3 1.3-3 3s1.3 3 3 3c2.5 0 3.5-3 3.5-3s1-3 3.5-3c1.7 0 3 1.3 3 3s-1.3 3-3 3c-2.5 0-3.5-3-3.5-3s-1-3-3.5-3z"/></svg><span>Meta Llama</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg><span>Groq</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7L11.5 7"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3A4 4 0 0 0 11 18.7L12.5 17"/></svg><span>LangChain</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 4v10l-7 4-7-4V7l7-4z"/><path d="M12 8l3.5 2v4L12 16l-3.5-2v-4L12 8z"/></svg><span>OpenAI</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4"/></svg><span>Claude</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c.7 5.3 4 9.3 10 10-6 .7-9.3 4.7-10 10-.7-5.3-4-9.3-10-10 6-.7 9.3-4.7 10-10z"/></svg><span>Gemini</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 8.5c-1.7 0-3 1.3-3 3s1.3 3 3 3c2.5 0 3.5-3 3.5-3s1-3 3.5-3c1.7 0 3 1.3 3 3s-1.3 3-3 3c-2.5 0-3.5-3-3.5-3s-1-3-3.5-3z"/></svg><span>Meta Llama</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg><span>Groq</span></div>
+        <div class="marquee-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7L11.5 7"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3A4 4 0 0 0 11 18.7L12.5 17"/></svg><span>LangChain</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <!-- Qué hacemos -->
+      <section class="what-we-build" id="soluciones" aria-labelledby="wwb-title">
+        <div class="wwb-container">
+          <header class="wwb-header">
+            <p class="wwb-eyebrow">Qué hacemos</p>
+            <h2 id="wwb-title">Esto es lo que construimos.</h2>
+          </header>
+
+          <!-- Slide 01 -->
+          <article class="wwb-slide is-active" role="tabpanel" id="wwb-slide-1" aria-labelledby="wwb-tab-1" tabindex="0">
+            <div class="wwb-copy">
+              <div class="wwb-meta">
+                <span class="wwb-counter">01 / 06</span>
+                <span class="wwb-pill">WEB</span>
               </div>
-              <h1>Ingeniería y Arquitectura en <span>Inteligencia Artificial</span></h1>
-              <p>Automatización precisa para educación, comercio y desarrollo de software. IA aplicada sin hype, con resultados medibles.</p>
-              <div class="hero-actions">
-                <a href="https://calendly.com/gussiciliano/30min" class="btn-primary" target="_blank" rel="noopener noreferrer">
-                  Charlemos
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              <h3>Tu página web</h3>
+              <p class="wwb-lead">Lo que ven tus clientes: rápida, clara y lista para generar consultas o vender.</p>
+              <div class="wwb-rule" aria-hidden="true"></div>
+              <p class="wwb-example-label">Ejemplo</p>
+              <p class="wwb-example">tu catálogo online con precios, WhatsApp directo y botón para comprar.</p>
+            </div>
+            <div class="wwb-stage">
+              <div class="wwb-card">
+              <div class="mock-head">
+                <div class="mock-head-text">
+                  <span class="mock-head-title">Web a medida</span>
+                  <span class="mock-head-sub">Catálogo y consultas</span>
+                </div>
+                <span class="mock-status-pill"><i aria-hidden="true"></i>Publicado</span>
+              </div>
+                <div class="mock-body">
+                  <div class="mock-browser">
+                    <div class="mock-browser-bar">
+                      <span class="mock-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                      <span class="mock-url">tuempresa.com.ar</span>
+                    </div>
+                    <div class="mock-browser-body">
+                      <div class="mock-site">
+                        <aside class="mock-site-nav" aria-hidden="true">
+                          <span class="mock-site-logo"></span>
+                          <span class="is-active">Inicio</span>
+                          <span>Catálogo</span>
+                          <span>Contacto</span>
+                        </aside>
+                        <div class="mock-site-main">
+                          <p class="mock-site-kicker">Productos</p>
+                          <p class="mock-site-title">Catálogo online</p>
+                          <div class="mock-site-grid">
+                            <div class="mock-tile"><span class="mock-tile-thumb"></span><span class="mock-tile-info"><span class="mock-tile-name">Remeras</span><span class="mock-tile-price">desde $12.000</span></span></div>
+                            <div class="mock-tile"><span class="mock-tile-thumb mock-tile-thumb--alt"></span><span class="mock-tile-info"><span class="mock-tile-name">Tazas</span><span class="mock-tile-price">desde $8.500</span></span></div>
+                          </div>
+                          <span class="mock-site-cta">Consultar</span>
+                        </div>
+                      </div>
+                      <div class="mock-metrics">
+                        <div class="mock-metric"><span class="mock-metric-label">Consultas hoy</span><span class="mock-metric-value">12</span><svg class="mock-spark" viewBox="0 0 60 16" fill="none" aria-hidden="true"><polyline points="0,13 10,11 20,12 30,7 40,8 50,4 60,3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                        <div class="mock-metric"><span class="mock-metric-label">Pedidos</span><span class="mock-metric-value">5</span><svg class="mock-spark" viewBox="0 0 60 16" fill="none" aria-hidden="true"><polyline points="0,12 10,12 20,9 30,10 40,6 50,7 60,4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                        <div class="mock-metric"><span class="mock-metric-label">Conversión</span><span class="mock-metric-value">3,4%</span><svg class="mock-spark" viewBox="0 0 60 16" fill="none" aria-hidden="true"><polyline points="0,14 10,12 20,13 30,9 40,7 50,6 60,5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 02 -->
+          <article class="wwb-slide" role="tabpanel" id="wwb-slide-2" aria-labelledby="wwb-tab-2" tabindex="0" hidden>
+            <div class="wwb-copy">
+              <div class="wwb-meta">
+                <span class="wwb-counter">02 / 06</span>
+                <span class="wwb-pill">APPS</span>
+              </div>
+              <h3>Tu app en el celular</h3>
+              <p class="wwb-lead">Para Android y iPhone, pensada para que clientes o empleados la usen sin vueltas.</p>
+              <div class="wwb-rule" aria-hidden="true"></div>
+              <p class="wwb-example-label">Ejemplo</p>
+              <p class="wwb-example">tus clientes siguen su pedido o reciben avisos desde el celular.</p>
+            </div>
+            <div class="wwb-stage">
+              <div class="wwb-card">
+                <div class="mock-app">
+                  <div class="mock-app-info">
+                    <div class="mock-head mock-head--stack">
+                      <div class="mock-head-text">
+                        <span class="mock-head-title">Apps</span>
+                        <span class="mock-head-sub">Android y iOS</span>
+                      </div>
+                    </div>
+                    <div class="mock-stores">
+                      <span class="mock-store"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 4.5v15l12-7.5L4 4.5z"/></svg>Disponible en Google Play</span>
+                      <span class="mock-store"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.7 12.6c0-2.2 1.8-3.3 1.9-3.4-1-1.5-2.6-1.7-3.2-1.7-1.4-.1-2.7.8-3.4.8-.7 0-1.8-.8-2.9-.8-1.5 0-2.9.9-3.6 2.2-1.6 2.7-.4 6.7 1.1 8.9.7 1.1 1.6 2.3 2.7 2.2 1.1 0 1.5-.7 2.8-.7s1.7.7 2.9.7c1.2 0 1.9-1.1 2.6-2.2.8-1.2 1.2-2.4 1.2-2.5-.1 0-2.1-.8-2.1-3.5zM16.3 5.9c.6-.7 1-1.7.9-2.7-.9 0-2 .6-2.6 1.3-.6.6-1.1 1.6-.9 2.6 1 .1 2-.5 2.6-1.2z"/></svg>Descargalo en App Store</span>
+                    </div>
+                  </div>
+                  <div class="mock-phone">
+                    <span class="mock-phone-notch" aria-hidden="true"></span>
+                    <div class="mock-phone-inner">
+                      <div class="mock-phone-status"><span>9:41</span><span class="mock-phone-bars" aria-hidden="true"></span></div>
+                      <p class="mock-phone-h">Tu pedido</p>
+                      <div class="mock-order">
+                        <div class="mock-order-top"><strong>#1042</strong><span class="mock-badge mock-badge--ship">En camino</span></div>
+                        <p class="mock-order-sub">Distribuidora Sur · 3 ítems</p>
+                        <div class="mock-order-track" aria-hidden="true"><span></span></div>
+                      </div>
+                      <span class="mock-phone-cta">Seguir envío</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 03 -->
+          <article class="wwb-slide" role="tabpanel" id="wwb-slide-3" aria-labelledby="wwb-tab-3" tabindex="0" hidden>
+            <div class="wwb-copy">
+              <div class="wwb-meta">
+                <span class="wwb-counter">03 / 06</span>
+                <span class="wwb-pill">GESTIÓN</span>
+              </div>
+              <h3>El sistema que lo ordena todo</h3>
+              <p class="wwb-lead">Ventas, stock, caja y clientes en un solo lugar, sin depender de diez planillas.</p>
+              <div class="wwb-rule" aria-hidden="true"></div>
+              <p class="wwb-example-label">Ejemplo</p>
+              <p class="wwb-example">cada pedido queda registrado con su cliente, su stock actualizado y su estado de cobro.</p>
+            </div>
+            <div class="wwb-stage">
+              <div class="wwb-card">
+              <div class="mock-head">
+                <div class="mock-head-text">
+                  <span class="mock-head-title">Sistema de gestión</span>
+                  <span class="mock-head-sub">Ventas, stock y caja</span>
+                </div>
+                <span class="mock-status-pill"><i aria-hidden="true"></i>En línea</span>
+              </div>
+                <div class="mock-body">
+                  <div class="mock-table">
+                    <div class="mock-row mock-row--head"><span>Pedido</span><span>Cliente</span><span>Monto</span><span>Estado</span></div>
+                    <div class="mock-row"><span class="mock-id">#1042</span><span class="mock-client">Distribuidora Sur</span><span class="mock-amount">$450.000</span><span class="mock-badge mock-badge--ok">Pagado</span></div>
+                    <div class="mock-row"><span class="mock-id">#1041</span><span class="mock-client">Café Central</span><span class="mock-amount">$128.500</span><span class="mock-badge mock-badge--ship">En envío</span></div>
+                    <div class="mock-row"><span class="mock-id">#1040</span><span class="mock-client">Librería Norte</span><span class="mock-amount">$76.200</span><span class="mock-badge mock-badge--wait">Pendiente</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 04 -->
+          <article class="wwb-slide" role="tabpanel" id="wwb-slide-4" aria-labelledby="wwb-tab-4" tabindex="0" hidden>
+            <div class="wwb-copy">
+              <div class="wwb-meta">
+                <span class="wwb-counter">04 / 06</span>
+                <span class="wwb-pill">INTEGRACIONES</span>
+              </div>
+              <h3>Conexión con otras herramientas</h3>
+              <p class="wwb-lead">Tu sistema habla con WhatsApp, tu tienda online, medios de pago o tu facturación.</p>
+              <div class="wwb-rule" aria-hidden="true"></div>
+              <p class="wwb-example-label">Ejemplo</p>
+              <p class="wwb-example">cuando entra un pedido por WhatsApp o web, se carga solo y actualiza el stock.</p>
+            </div>
+            <div class="wwb-stage">
+              <div class="wwb-card">
+              <div class="mock-head">
+                <div class="mock-head-text">
+                  <span class="mock-head-title">Integraciones</span>
+                  <span class="mock-head-sub">Todo conectado</span>
+                </div>
+                <span class="mock-status-pill"><i aria-hidden="true"></i>Sincronizado</span>
+              </div>
+                <div class="mock-body">
+                  <div class="mock-log">
+                    <div class="mock-log-row"><span class="mock-channel mock-channel--wa">WHATSAPP</span><span class="mock-log-action">Nuevo pedido recibido</span><span class="mock-log-ok">OK</span></div>
+                    <div class="mock-log-row"><span class="mock-channel mock-channel--web">TIENDA WEB</span><span class="mock-log-action">Stock actualizado</span><span class="mock-log-ok">OK</span></div>
+                    <div class="mock-log-row"><span class="mock-channel mock-channel--fac">FACTURACIÓN</span><span class="mock-log-action">Comprobante emitido</span><span class="mock-log-ok">OK</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 05 -->
+          <article class="wwb-slide" role="tabpanel" id="wwb-slide-5" aria-labelledby="wwb-tab-5" tabindex="0" hidden>
+            <div class="wwb-copy">
+              <div class="wwb-meta">
+                <span class="wwb-counter">05 / 06</span>
+                <span class="wwb-pill">IA APLICADA</span>
+              </div>
+              <h3>Inteligencia artificial que trabaja por vos</h3>
+              <p class="wwb-lead">Responde consultas frecuentes y automatiza tareas repetitivas sobre los datos de tu negocio.</p>
+              <div class="wwb-rule" aria-hidden="true"></div>
+              <p class="wwb-example-label">Ejemplo</p>
+              <p class="wwb-example">le preguntás «¿qué presupuestos quedaron sin responder hoy?» y te responde al toque.</p>
+            </div>
+            <div class="wwb-stage">
+              <div class="wwb-card">
+              <div class="mock-head">
+                <div class="mock-head-text">
+                  <span class="mock-head-title">IA Aplicada</span>
+                  <span class="mock-head-sub">Asistente en tus procesos</span>
+                </div>
+                <div class="mock-head-right mock-models"><span class="mock-model">OpenAI</span><span class="mock-model">Claude</span><span class="mock-model">Gemini</span></div>
+              </div>
+                <div class="mock-body">
+                  <div class="mock-assistant">
+                    <p class="mock-chat-user">¿Qué presupuestos quedaron sin responder hoy?</p>
+                    <div class="mock-chat-ai">
+                      <span class="mock-chat-label">Asistente de tu negocio</span>
+                      <ul class="mock-quotes">
+                        <li><strong>#221 · $1.200.000</strong></li>
+                        <li><strong>#224 · $840.000</strong></li>
+                        <li><strong>#229 · $310.000</strong></li>
+                      </ul>
+                      <p class="mock-chat-foot">3 oportunidades listas para seguimiento</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 06 -->
+          <article class="wwb-slide" role="tabpanel" id="wwb-slide-6" aria-labelledby="wwb-tab-6" tabindex="0" hidden>
+            <div class="wwb-copy">
+              <div class="wwb-meta">
+                <span class="wwb-counter">06 / 06</span>
+                <span class="wwb-pill">SOPORTE</span>
+              </div>
+              <h3>Online y cuidado</h3>
+              <p class="wwb-lead">Lo publicamos, lo monitoreamos y lo hacemos crecer a medida que tu empresa avanza.</p>
+              <div class="wwb-rule" aria-hidden="true"></div>
+              <p class="wwb-example-label">Ejemplo</p>
+              <p class="wwb-example">sumás una función nueva o un reporte y lo implementamos nosotros, sin que tengas que tocar nada.</p>
+            </div>
+            <div class="wwb-stage">
+              <div class="wwb-card">
+              <div class="mock-head">
+                <div class="mock-head-text">
+                  <span class="mock-head-title">Online y cuidado</span>
+                  <span class="mock-head-sub">Monitoreo y evolución</span>
+                </div>
+                <span class="mock-status-pill"><i aria-hidden="true"></i>99.9% online</span>
+              </div>
+                <div class="mock-body">
+                  <ul class="mock-status">
+                    <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Sistema publicado con certificado SSL</span></li>
+                    <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Copias de seguridad automáticas diarias</span></li>
+                    <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Nuevas funciones y reportes sin cortes</span></li>
+                  </ul>
+                  <div class="mock-uptime">
+                    <div class="mock-uptime-bar" aria-hidden="true"><span></span></div>
+                    <div class="mock-uptime-legend"><span>Últimos 30 días</span><span>99.9%</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="wwb-dock">
+          <button type="button" class="wwb-arrow" data-dir="-1" aria-label="Slide anterior">←</button>
+          <div class="wwb-dots" role="tablist" aria-label="Carrusel de servicios">
+            <button type="button" role="tab" id="wwb-tab-1" aria-controls="wwb-slide-1" aria-selected="true" tabindex="0" class="wwb-dot">01</button>
+            <button type="button" role="tab" id="wwb-tab-2" aria-controls="wwb-slide-2" aria-selected="false" tabindex="-1" class="wwb-dot">02</button>
+            <button type="button" role="tab" id="wwb-tab-3" aria-controls="wwb-slide-3" aria-selected="false" tabindex="-1" class="wwb-dot">03</button>
+            <button type="button" role="tab" id="wwb-tab-4" aria-controls="wwb-slide-4" aria-selected="false" tabindex="-1" class="wwb-dot">04</button>
+            <button type="button" role="tab" id="wwb-tab-5" aria-controls="wwb-slide-5" aria-selected="false" tabindex="-1" class="wwb-dot">05</button>
+            <button type="button" role="tab" id="wwb-tab-6" aria-controls="wwb-slide-6" aria-selected="false" tabindex="-1" class="wwb-dot">06</button>
+          </div>
+          <button type="button" class="wwb-arrow" data-dir="1" aria-label="Slide siguiente">→</button>
+          <span class="wwb-sep" aria-hidden="true"></span>
+          <button type="button" class="wwb-toggle" aria-pressed="false">Pausar</button>
+        </div>
+      </section>
+
+      <!-- Proyectos -->
+      <section class="projects-section" id="casos-de-exito" aria-labelledby="projects-title">
+        <div class="projects-inner">
+          <header class="projects-header">
+            <p class="projects-eyebrow">Trabajos seleccionados</p>
+            <h2 id="projects-title">Sistemas que ya funcionan en empresas reales</h2>
+            <p class="projects-lead">Tocá cualquier proyecto para ver un resumen rápido o entrá a la página de detalle para explorar el recorrido y las pantallas.</p>
+          </header>
+          <div class="projects-grid">
+            <!-- Proyecto 0: CRM -->
+            <article class="project-card">
+              <div class="project-media">
+                <img src="assets/img/demo-crm.png" alt="Vista previa del CRM Comercial a medida" loading="lazy">
+                <span class="project-media-tag">Vista rápida · Demo 1:45 min</span>
+              </div>
+              <div class="project-body">
+                <p class="project-category">Gestión comercial · PyMEs y comercios</p>
+                <h3 class="project-title">CRM Comercial a Medida</h3>
+                <p class="project-desc">Seguimiento de consultas por WhatsApp, presupuestos y clientes pensado para equipos de venta que necesitan orden rápido sin sistemas complejos.</p>
+              </div>
+              <div class="project-footer">
+                <button type="button" class="project-quick" data-project="0">Resumen rápido</button>
+                <a class="project-cta" href="proyecto-crm.html">Ver detalle y demo ↗</a>
+              </div>
+            </article>
+            <!-- Proyecto 1: ERP -->
+            <article class="project-card">
+              <div class="project-media">
+                <img src="assets/img/demo-erp.png" alt="Vista previa del ERP de Gestión Operativa" loading="lazy">
+                <span class="project-media-tag">Vista rápida · Demo 1:50 min</span>
+              </div>
+              <div class="project-body">
+                <p class="project-category">Gestión operativa · Stock, compras y administración</p>
+                <h3 class="project-title">ERP de Gestión Operativa</h3>
+                <p class="project-desc">Control de inventario, compras, pedidos, caja diaria y cuentas corrientes en una única plataforma hecha a la medida de tu operación.</p>
+              </div>
+              <div class="project-footer">
+                <button type="button" class="project-quick" data-project="1">Resumen rápido</button>
+                <a class="project-cta" href="proyecto-erp.html">Ver detalle y demo ↗</a>
+              </div>
+            </article>
+            <!-- Proyecto 2: Web -->
+            <article class="project-card">
+              <div class="project-media">
+                <img src="assets/img/tu-asesor.png" alt="Captura del sitio GS Tu Asesor" loading="lazy">
+                <span class="project-media-tag">Caso real · GS Tu Asesor</span>
+              </div>
+              <div class="project-body">
+                <p class="project-category">Web comercial · Captación y consultas</p>
+                <h3 class="project-title">Sitios Web que Generan Consultas</h3>
+                <p class="project-desc">Páginas rápidas, claras y adaptadas al celular con foco en conversión, botón directo a WhatsApp y panel simple para actualizar contenidos.</p>
+              </div>
+              <div class="project-footer">
+                <button type="button" class="project-quick" data-project="2">Resumen rápido</button>
+                <a class="project-cta" href="https://calendly.com/gussiciliano/30min" target="_blank" rel="noopener noreferrer">Consultar por una web ↗</a>
+              </div>
+            </article>
+            <!-- Proyecto 3: Yaya -->
+            <article class="project-card">
+              <div class="project-media project-media--phone">
+                <img src="assets/img/yaya-app.jpg" alt="Captura de la app Yaya en Android" loading="lazy">
+                <span class="project-media-tag">App Android · Accesibilidad y voz</span>
+              </div>
+              <div class="project-body">
+                <p class="project-category">App móvil · Uso diario</p>
+                <h3 class="project-title">Yaya — Recordatorios Simples por Voz</h3>
+                <p class="project-desc">Aplicación Android desarrollada a medida y lanzada para el uso diario, pensada para adultos mayores y personas con poca cercanía a la tecnología.</p>
+              </div>
+              <div class="project-footer">
+                <button type="button" class="project-quick" data-project="3">Resumen rápido</button>
+                <a class="project-cta" href="https://calendly.com/gussiciliano/30min" target="_blank" rel="noopener noreferrer">Consultar por una app ↗</a>
+              </div>
+            </article>
+          </div>
+        </div>
+        <dialog id="project-modal" class="project-modal" aria-labelledby="modal-project-title">
+          <div class="project-modal-inner">
+            <header class="project-modal-head">
+              <p class="project-modal-eyebrow" id="modal-project-category"></p>
+              <div class="project-modal-head-row">
+                <h3 id="modal-project-title"></h3>
+                <button type="button" class="project-modal-close" aria-label="Cerrar">✕</button>
+              </div>
+            </header>
+            <div class="project-modal-body">
+              <section class="project-modal-block">
+                <h4>El problema habitual</h4>
+                <p id="modal-project-problem"></p>
+              </section>
+              <section class="project-modal-block">
+                <h4>Cómo lo resolvemos</h4>
+                <p id="modal-project-solution"></p>
+              </section>
+              <hr>
+              <section class="project-modal-block">
+                <h4>Qué incluye esta solución</h4>
+                <ul class="project-modal-list" id="modal-project-features"></ul>
+              </section>
+            </div>
+            <footer class="project-modal-foot">
+              <a class="project-modal-secondary" href="https://calendly.com/gussiciliano/30min" target="_blank" rel="noopener noreferrer">Agendar demo en vivo</a>
+              <a class="project-modal-primary" id="modal-project-cta" href="#">Ver página de detalle y video ↗</a>
+            </footer>
+          </div>
+        </dialog>
+      </section>
+
+      <!-- Cómo trabajamos -->
+      <section class="process-section" id="metodologia" aria-labelledby="process-title">
+        <div class="process-inner">
+          <header class="process-header">
+            <p class="process-eyebrow">CÓMO TRABAJAMOS</p>
+            <h2 id="process-title">Un proceso claro, de la idea a producción.</h2>
+            <p class="process-lead">En cada etapa sabés en qué estamos y qué recibís.</p>
+            <a href="#casos-de-exito" class="process-sublink">VER SISTEMAS EN FUNCIONAMIENTO →</a>
+          </header>
+
+          <div class="process-timeline" aria-hidden="true">
+            <span class="process-node is-active"></span>
+            <span class="process-node"></span>
+            <span class="process-node"></span>
+            <span class="process-node"></span>
+            <span class="process-node"></span>
+          </div>
+
+          <div class="process-grid">
+            <!-- 01 · Descubrimiento -->
+            <article class="process-card is-active" data-step="0" tabindex="0">
+              <div class="process-card-top">
+                <span class="process-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
+                <span class="process-card-num">01</span>
+              </div>
+              <h3 class="process-card-title">Descubrimiento</h3>
+              <p class="process-card-desc">Entendemos tu negocio, cómo trabaja tu equipo y qué conviene construir primero.</p>
+              <div class="process-mini process-mini--chat">
+                <span class="process-mini-label">Conversación</span>
+                <div class="mini-bubble mini-bubble--q">¿Quién carga la venta: mostrador o vendedor?</div>
+                <div class="mini-bubble mini-bubble--a">Desde el celular, y entra directo al sistema</div>
+              </div>
+              <div class="process-card-foot">
+                <span class="process-card-foot-label">RECIBÍS</span>
+                <p class="process-card-foot-text">Propuesta y presupuesto cerrado</p>
+              </div>
+            </article>
+
+            <!-- 02 · Diseño -->
+            <article class="process-card" data-step="1" tabindex="0">
+              <div class="process-card-top">
+                <span class="process-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></span>
+                <span class="process-card-num">02</span>
+              </div>
+              <h3 class="process-card-title">Diseño</h3>
+              <p class="process-card-desc">Diseñamos flujos y pantallas simples, y los validamos con vos antes de programar.</p>
+              <div class="process-mini process-mini--design">
+                <span class="process-mini-label">Diseño</span>
+                <div class="mini-canvas">
+                  <span class="mini-badge">1440 × 900</span>
+                  <p class="mini-canvas-title">Stock que cierra. Ventas que se cobran.</p>
+                  <span class="mini-pill">Pantallas</span>
+                </div>
+              </div>
+              <div class="process-card-foot">
+                <span class="process-card-foot-label">RECIBÍS</span>
+                <p class="process-card-foot-text">Prototipo navegable</p>
+              </div>
+            </article>
+
+            <!-- 03 · Desarrollo -->
+            <article class="process-card" data-step="2" tabindex="0">
+              <div class="process-card-top">
+                <span class="process-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>
+                <span class="process-card-num">03</span>
+              </div>
+              <h3 class="process-card-title">Desarrollo</h3>
+              <p class="process-card-desc">Construimos en ciclos cortos y te mostramos avances reales todas las semanas.</p>
+              <div class="process-mini process-mini--code">
+                <span class="process-mini-label">Desarrollo</span>
+                <div class="mini-code">
+                  <span class="mini-code-line l1"></span>
+                  <span class="mini-code-line l2"></span>
+                  <span class="mini-code-line l3"></span>
+                  <span class="mini-code-line l4"></span>
+                </div>
+                <span class="mini-foot">Avance de la semana</span>
+              </div>
+              <div class="process-card-foot">
+                <span class="process-card-foot-label">RECIBÍS</span>
+                <p class="process-card-foot-text">Entregas y demos semanales</p>
+              </div>
+            </article>
+
+            <!-- 04 · Lanzamiento -->
+            <article class="process-card" data-step="3" tabindex="0">
+              <div class="process-card-top">
+                <span class="process-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></span>
+                <span class="process-card-num">04</span>
+              </div>
+              <h3 class="process-card-title">Lanzamiento</h3>
+              <p class="process-card-desc">Publicamos con monitoreo, migramos tus datos y dejamos todo en tus manos.</p>
+              <div class="process-mini process-mini--term">
+                <span class="process-mini-label">Terminal</span>
+                <div class="mini-term">
+                  <span class="mini-term-line ok">Build ✓</span>
+                  <span class="mini-term-line ok">Tests ✓</span>
+                  <span class="mini-term-line ok">Deploy ✓</span>
+                  <span class="mini-term-line url">● sistema.tuempresa.com</span>
+                </div>
+                <span class="mini-pill">Publicado</span>
+              </div>
+              <div class="process-card-foot">
+                <span class="process-card-foot-label">RECIBÍS</span>
+                <p class="process-card-foot-text">Deploy y traspaso de accesos</p>
+              </div>
+            </article>
+
+            <!-- 05 · Soporte y evolución -->
+            <article class="process-card" data-step="4" tabindex="0">
+              <div class="process-card-top">
+                <span class="process-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></span>
+                <span class="process-card-num">05</span>
+              </div>
+              <h3 class="process-card-title">Soporte y evolución</h3>
+              <p class="process-card-desc">Seguimos al lado del sistema: acompañamos a tu equipo, medimos y sumamos mejoras.</p>
+              <div class="process-mini process-mini--ops">
+                <span class="process-mini-label">Operación</span>
+                <span class="mini-status"><i class="mini-dot" aria-hidden="true"></i>Sistema online · 99.9%</span>
+                <div class="mini-note">Nueva mejora publicada sin cortes</div>
+              </div>
+              <div class="process-card-foot">
+                <span class="process-card-foot-label">RECIBÍS</span>
+                <p class="process-card-foot-text">Soporte con tiempos de respuesta acordados</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="process-cta-wrap">
+            <a href="https://calendly.com/gussiciliano/30min" target="_blank" rel="noopener noreferrer" class="process-cta">Empezá por una charla de descubrimiento →</a>
+          </div>
+        </div>
+      </section>
+      <!-- Confían en nosotros -->
+      <section class="trust-section" aria-labelledby="trust-title">
+        <div class="trust-inner">
+          <header class="trust-header">
+            <p class="trust-eyebrow">Confían en nosotros</p>
+            <h2 id="trust-title">Organizaciones y empresas que trabajan con nuestro equipo</h2>
+          </header>
+          <div class="trust-grid">
+            <article class="trust-card">
+              <h3>UNLa</h3>
+              <p class="trust-card-sub">Universidad Nacional de Lanús</p>
+              <p class="trust-card-desc">Desarrollo de software educativo e institucional</p>
+            </article>
+            <article class="trust-card">
+              <h3>B2BLatam</h3>
+              <p class="trust-card-sub">Comunidad y consultora B2B</p>
+              <p class="trust-card-desc">Capacitación en IA aplicada a equipos de negocio</p>
+            </article>
+            <article class="trust-card">
+              <h3>GS Tu Asesor</h3>
+              <p class="trust-card-sub">Asesoramiento comercial y gestión</p>
+              <p class="trust-card-desc">Herramientas digitales para operación y atención</p>
+            </article>
+            <article class="trust-card">
+              <h3>La Casa del Estampado</h3>
+              <p class="trust-card-sub">Indumentaria y estampados</p>
+              <p class="trust-card-desc">CRM comercial a medida e integración con WhatsApp</p>
+            </article>
+          </div>
+          <div class="trust-featured">
+            <div class="trust-featured-media">
+              <img src="assets/img/capacitacion-ia.png" alt="Capacitación en IA aplicada junto a B2BLatam" loading="lazy" width="960" height="640">
+            </div>
+            <div class="trust-featured-body">
+              <span class="trust-tag">Caso destacado · B2BLatam · Capacitación en IA aplicada</span>
+              <h3>De la teoría al uso diario en equipos comerciales y operativos</h3>
+              <p>Junto a B2BLatam diseñamos instancias prácticas de capacitación en inteligencia artificial aplicada para profesionales de negocio. En lugar de conceptos técnicos abstractos, trabajamos directamente sobre tareas reales: preparación de propuestas, síntesis de reuniones y análisis de información comercial.</p>
+              <div class="trust-pillars">
+                <div class="trust-pillar">
+                  <strong>Enfoque 100% práctico</strong>
+                  <span>Casos reales de cada área</span>
+                </div>
+                <div class="trust-pillar">
+                  <strong>Sin perfil técnico</strong>
+                  <span>Lenguaje claro de negocio</span>
+                </div>
+                <div class="trust-pillar">
+                  <strong>Adopción inmediata</strong>
+                  <span>Herramientas listas para usar</span>
+                </div>
+              </div>
+              <a href="#contacto" class="trust-link">Consultar por capacitaciones para tu empresa ↗</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- Preguntas frecuentes -->
+      <section class="faq-section" aria-labelledby="faq-title">
+        <div class="faq-inner">
+          <div class="faq-layout">
+            <div class="faq-intro">
+              <p class="faq-eyebrow">Preguntas frecuentes</p>
+              <h2 id="faq-title">Dudas habituales antes de empezar</h2>
+              <p class="faq-lead">Si preferís charlar tu caso puntual en persona o por videollamada, podés agendar 30 minutos sin compromiso.</p>
+            </div>
+            <div class="faq-list">
+              <details class="faq-item" open>
+                <summary>¿Cuánto tiempo tarda implementar un CRM, un ERP o un sistema a medida?<span class="faq-chevron" aria-hidden="true">⌄</span></summary>
+                <div class="faq-answer"><p>Depende del alcance, pero trabajamos por etapas rápidas para que veas valor pronto. Una primera versión funcional suele estar lista en 4 a 8 semanas, con avances visibles cada dos semanas.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary>¿Sirve para una PyME o comercio chico, o solo para empresas grandes?<span class="faq-chevron" aria-hidden="true">⌄</span></summary>
+                <div class="faq-answer"><p>Justamente trabajamos con PyMEs, comercios y organizaciones que quieren profesionalizar su gestión sin pagar estructuras pensadas para multinacionales. Ajustamos el alcance a tu realidad actual.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary>¿Podemos empezar resolviendo un problema puntual y sumar módulos después?<span class="faq-chevron" aria-hidden="true">⌄</span></summary>
+                <div class="faq-answer"><p>Sí. De hecho es lo que recomendamos: empezar por el cuello de botella principal (por ejemplo seguimiento de ventas o control de stock) y sumar nuevas áreas una vez que tu equipo ya usa el sistema con comodidad.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary>Hoy manejamos todo en Excel y WhatsApp. ¿Nos ayudan a migrar la información?<span class="faq-chevron" aria-hidden="true">⌄</span></summary>
+                <div class="faq-answer"><p>Sí. Relevamos tus planillas actuales, limpiamos duplicados junto a tu equipo e importamos clientes, productos y saldos iniciales para que arranques con tu información histórica ordenada.</p></div>
+              </details>
+              <details class="faq-item">
+                <summary>¿Incluyen capacitación y soporte después de lanzar el sistema?<span class="faq-chevron" aria-hidden="true">⌄</span></summary>
+                <div class="faq-answer"><p>Siempre. Acompañamos la puesta en marcha, capacitamos a quienes van a usar el sistema todos los días y ofrecemos soporte cercano para resolver dudas o incorporar mejoras cuando tu empresa crezca.</p></div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+            <!-- Contacto -->
+      <section class="contact-section" id="contacto" aria-labelledby="contact-title">
+        <div class="contact-inner">
+          <div class="contact-layout">
+
+            <div class="contact-info">
+              <p class="contact-eyebrow">Contacto</p>
+              <h2 id="contact-title">Charlemos sobre lo que necesitás ordenar en tu empresa</h2>
+              <p class="contact-lead">En 30 minutos revisamos cómo trabajás hoy, qué proceso te está frenando y cuál es la forma más simple de resolverlo. Sin compromiso ni vueltas técnicas.</p>
+
+              <div class="contact-quick">
+                <a class="contact-quick-item" href="https://calendly.com/gussiciliano/30min" target="_blank" rel="noopener noreferrer">
+                  <span class="contact-quick-label">Videollamada de 30 min</span>
+                  <span class="contact-quick-action">Agendar ahora →</span>
                 </a>
-                <a href="#soluciones" class="btn-secondary">Nuestros Servicios</a>
+                <a class="contact-quick-item" href="mailto:gussiciliano@gmail.com">
+                  <span class="contact-quick-label">Escribinos directo</span>
+                  <span class="contact-quick-action">gussiciliano@gmail.com</span>
+                </a>
               </div>
-              <div class="hero-pillars">
-                <div class="hero-pillar">
-                  <span class="hero-pillar-dot" aria-hidden="true"></span>
-                  <span>Educación</span>
+            </div>
+
+            <div class="contact-card">
+              <form id="contact-form" novalidate>
+                <div class="contact-field">
+                  <label for="cf-name">Nombre *</label>
+                  <input id="cf-name" name="nombre" type="text" required autocomplete="name" placeholder="Tu nombre y apellido">
                 </div>
-                <div class="hero-pillar">
-                  <span class="hero-pillar-dot" aria-hidden="true"></span>
-                  <span>Comercio</span>
+                <div class="contact-field">
+                  <label for="cf-company">Empresa o rubro</label>
+                  <input id="cf-company" name="empresa" type="text" autocomplete="organization" placeholder="Nombre de tu empresa o rubro">
                 </div>
-                <div class="hero-pillar">
-                  <span class="hero-pillar-dot" aria-hidden="true"></span>
-                  <span>Desarrollo de Software</span>
+                <div class="contact-field">
+                  <label for="cf-need">¿Qué necesitás resolver?</label>
+                  <select id="cf-need" name="necesidad">
+                    <option value="CRM y seguimiento de ventas">CRM y seguimiento de ventas</option>
+                    <option value="ERP: stock, compras y caja">ERP: stock, compras y caja</option>
+                    <option value="Página web comercial">Página web comercial</option>
+                    <option value="App móvil">App móvil</option>
+                    <option value="Capacitación en IA">Capacitación en IA</option>
+                    <option value="Otro">Otro</option>
+                  </select>
                 </div>
-              </div>
-            </div>
-            <div class="hero-visual" aria-hidden="true">
-              <svg class="neural-svg" viewBox="0 0 800 450" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-                <defs>
-                  <linearGradient id="gradInput" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stop-color="#3B82C4"/>
-                    <stop offset="100%" stop-color="#60A5FA"/>
-                  </linearGradient>
-                  <linearGradient id="gradHidden1" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stop-color="#8B5CF6"/>
-                    <stop offset="100%" stop-color="#D946EF"/>
-                  </linearGradient>
-                  <linearGradient id="gradHidden2" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stop-color="#D946EF"/>
-                    <stop offset="100%" stop-color="#F97316"/>
-                  </linearGradient>
-                  <linearGradient id="gradOutput" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stop-color="#F97316"/>
-                    <stop offset="100%" stop-color="#FB923C"/>
-                  </linearGradient>
-                  <linearGradient id="conn1" x1="0%" y1="0%" x2="100%" y2="0%">
-                    <stop offset="0%" stop-color="#3B82C4" stop-opacity="0.3"/>
-                    <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.3"/>
-                    <stop offset="100%" stop-color="#D946EF" stop-opacity="0.15"/>
-                  </linearGradient>
-                  <linearGradient id="conn2" x1="0%" y1="0%" x2="100%" y2="0%">
-                    <stop offset="0%" stop-color="#D946EF" stop-opacity="0.25"/>
-                    <stop offset="50%" stop-color="#D946EF" stop-opacity="0.25"/>
-                    <stop offset="100%" stop-color="#F97316" stop-opacity="0.15"/>
-                  </linearGradient>
-                  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-                    <feGaussianBlur stdDeviation="4" result="blur"/>
-                    <feMerge>
-                      <feMergeNode in="blur"/>
-                      <feMergeNode in="SourceGraphic"/>
-                    </feMerge>
-                  </filter>
-                  <filter id="glowIntense" x="-100%" y="-100%" width="300%" height="300%">
-                    <feGaussianBlur stdDeviation="8" result="blur"/>
-                    <feMerge>
-                      <feMergeNode in="blur"/>
-                      <feMergeNode in="SourceGraphic"/>
-                    </feMerge>
-                  </filter>
-                  <filter id="glowSoft" x="-50%" y="-50%" width="200%" height="200%">
-                    <feGaussianBlur stdDeviation="2" result="blur"/>
-                    <feMerge>
-                      <feMergeNode in="blur"/>
-                      <feMergeNode in="SourceGraphic"/>
-                    </feMerge>
-                  </filter>
-                </defs>
-                <style>
-                  @keyframes pulse { 0%, 100% { opacity: 0.6; } 50% { opacity: 1; } }
-                  @keyframes pulseSoft { 0%, 100% { opacity: 0.4; } 50% { opacity: 0.7; } }
-                  @keyframes dashFlow { to { stroke-dashoffset: -200; } }
-                  .node-input { animation: pulse 3s ease-in-out infinite; }
-                  .node-hidden { animation: pulseSoft 4s ease-in-out infinite; }
-                  .node-output { animation: pulse 2.5s ease-in-out infinite; }
-                  .conn-flow { stroke-dasharray: 4 6; animation: dashFlow 3s linear infinite; }
-                </style>
-                <rect width="800" height="450" fill="var(--dark)"/>
-                <g stroke="rgba(255,255,255,0.025)" stroke-width="0.5">
-                  <line x1="0" y1="0" x2="800" y2="0"/> <line x1="0" y1="50" x2="800" y2="50"/>
-                  <line x1="0" y1="100" x2="800" y2="100"/> <line x1="0" y1="150" x2="800" y2="150"/>
-                  <line x1="0" y1="200" x2="800" y2="200"/> <line x1="0" y1="250" x2="800" y2="250"/>
-                  <line x1="0" y1="300" x2="800" y2="300"/> <line x1="0" y1="350" x2="800" y2="350"/>
-                  <line x1="0" y1="400" x2="800" y2="400"/> <line x1="0" y1="450" x2="800" y2="450"/>
-                  <line x1="0" y1="0" x2="0" y2="450"/> <line x1="100" y1="0" x2="100" y2="450"/>
-                  <line x1="200" y1="0" x2="200" y2="450"/> <line x1="300" y1="0" x2="300" y2="450"/>
-                  <line x1="400" y1="0" x2="400" y2="450"/> <line x1="500" y1="0" x2="500" y2="450"/>
-                  <line x1="600" y1="0" x2="600" y2="450"/> <line x1="700" y1="0" x2="700" y2="450"/>
-                  <line x1="800" y1="0" x2="800" y2="450"/>
-                </g>
-                <g stroke="url(#conn1)" stroke-width="0.8" fill="none">
-                  <line x1="100" y1="110" x2="210" y2="70"/> <line x1="100" y1="110" x2="210" y2="140"/>
-                  <line x1="100" y1="110" x2="210" y2="210"/> <line x1="100" y1="110" x2="210" y2="290"/>
-                  <line x1="100" y1="190" x2="210" y2="70"/> <line x1="100" y1="190" x2="210" y2="140"/>
-                  <line x1="100" y1="190" x2="210" y2="210"/> <line x1="100" y1="190" x2="210" y2="290"/>
-                  <line x1="100" y1="190" x2="210" y2="360"/> <line x1="100" y1="270" x2="210" y2="140"/>
-                  <line x1="100" y1="270" x2="210" y2="210"/> <line x1="100" y1="270" x2="210" y2="290"/>
-                  <line x1="100" y1="270" x2="210" y2="360"/> <line x1="100" y1="350" x2="210" y2="70"/>
-                  <line x1="100" y1="350" x2="210" y2="210"/> <line x1="100" y1="350" x2="210" y2="290"/>
-                  <line x1="100" y1="350" x2="210" y2="360"/>
-                  <line x1="230" y1="70" x2="370" y2="60"/> <line x1="230" y1="70" x2="370" y2="150"/>
-                  <line x1="230" y1="70" x2="370" y2="240"/> <line x1="230" y1="140" x2="370" y2="60"/>
-                  <line x1="230" y1="140" x2="370" y2="150"/> <line x1="230" y1="140" x2="370" y2="240"/>
-                  <line x1="230" y1="140" x2="370" y2="330"/> <line x1="230" y1="210" x2="370" y2="60"/>
-                  <line x1="230" y1="210" x2="370" y2="150"/> <line x1="230" y1="210" x2="370" y2="240"/>
-                  <line x1="230" y1="210" x2="370" y2="330"/> <line x1="230" y1="290" x2="370" y2="150"/>
-                  <line x1="230" y1="290" x2="370" y2="240"/> <line x1="230" y1="290" x2="370" y2="330"/>
-                  <line x1="230" y1="360" x2="370" y2="60"/> <line x1="230" y1="360" x2="370" y2="150"/>
-                  <line x1="230" y1="360" x2="370" y2="330"/>
-                </g>
-                <g stroke="url(#conn2)" stroke-width="0.9" fill="none">
-                  <line x1="390" y1="60" x2="570" y2="130"/> <line x1="390" y1="60" x2="570" y2="300"/>
-                  <line x1="390" y1="150" x2="570" y2="130"/> <line x1="390" y1="150" x2="570" y2="300"/>
-                  <line x1="390" y1="240" x2="570" y2="130"/> <line x1="390" y1="240" x2="570" y2="300"/>
-                  <line x1="390" y1="330" x2="570" y2="130"/> <line x1="390" y1="330" x2="570" y2="300"/>
-                </g>
-                <g class="node-input">
-                  <circle cx="100" cy="110" r="8" fill="url(#gradInput)" filter="url(#glow)"/>
-                  <circle cx="100" cy="190" r="8" fill="url(#gradInput)" filter="url(#glow)"/>
-                  <circle cx="100" cy="270" r="8" fill="url(#gradInput)" filter="url(#glow)"/>
-                  <circle cx="100" cy="350" r="8" fill="url(#gradInput)" filter="url(#glow)"/>
-                </g>
-                <g class="node-hidden">
-                  <circle cx="220" cy="70" r="9" fill="url(#gradHidden1)" filter="url(#glow)"/>
-                  <circle cx="220" cy="140" r="7" fill="url(#gradHidden1)" filter="url(#glowSoft)"/>
-                  <circle cx="220" cy="210" r="10" fill="url(#gradHidden1)" filter="url(#glow)"/>
-                  <circle cx="220" cy="290" r="7" fill="url(#gradHidden1)" filter="url(#glowSoft)"/>
-                  <circle cx="220" cy="360" r="8" fill="url(#gradHidden1)" filter="url(#glow)"/>
-                </g>
-                <g class="node-hidden">
-                  <circle cx="380" cy="60" r="8" fill="url(#gradHidden2)" filter="url(#glow)"/>
-                  <circle cx="380" cy="150" r="10" fill="url(#gradHidden2)" filter="url(#glow)"/>
-                  <circle cx="380" cy="240" r="7" fill="url(#gradHidden2)" filter="url(#glowSoft)"/>
-                  <circle cx="380" cy="330" r="9" fill="url(#gradHidden2)" filter="url(#glow)"/>
-                </g>
-                <g class="node-output">
-                  <circle cx="580" cy="130" r="12" fill="url(#gradOutput)" filter="url(#glowIntense)"/>
-                  <circle cx="580" cy="300" r="12" fill="url(#gradOutput)" filter="url(#glowIntense)"/>
-                </g>
-                <g class="node-input">
-                  <circle cx="100" cy="110" r="14" fill="none" stroke="url(#gradInput)" stroke-width="1" opacity="0.3" filter="url(#glowSoft)"/>
-                  <circle cx="100" cy="190" r="14" fill="none" stroke="url(#gradInput)" stroke-width="1" opacity="0.3" filter="url(#glowSoft)"/>
-                  <circle cx="100" cy="270" r="14" fill="none" stroke="url(#gradInput)" stroke-width="1" opacity="0.3" filter="url(#glowSoft)"/>
-                  <circle cx="100" cy="350" r="14" fill="none" stroke="url(#gradInput)" stroke-width="1" opacity="0.3" filter="url(#glowSoft)"/>
-                </g>
-                <g stroke="url(#conn1)" stroke-width="1.2" fill="none" class="conn-flow" opacity="0.5">
-                  <line x1="100" y1="190" x2="220" y2="210"/>
-                  <line x1="220" y1="210" x2="380" y2="150"/>
-                  <line x1="380" y1="150" x2="580" y2="130"/>
-                </g>
-                <radialGradient id="bgGlowLeft" cx="20%" cy="50%" r="40%">
-                  <stop offset="0%" stop-color="#3B82C4" stop-opacity="0.06"/>
-                  <stop offset="100%" stop-color="var(--dark)" stop-opacity="0"/>
-                </radialGradient>
-                <radialGradient id="bgGlowRight" cx="80%" cy="50%" r="30%">
-                  <stop offset="0%" stop-color="#F97316" stop-opacity="0.05"/>
-                  <stop offset="100%" stop-color="var(--dark)" stop-opacity="0"/>
-                </radialGradient>
-                <rect width="800" height="450" fill="url(#bgGlowLeft)"/>
-                <rect width="800" height="450" fill="url(#bgGlowRight)"/>
-              </svg>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Clients -->
-      <section class="clients" aria-label="Clientes">
-        <p class="clients-label">Confían en nosotros</p>
-        <div class="clients-list">
-          <a href="https://www.unla.edu.ar/" class="client-item" target="_blank" rel="noopener noreferrer" aria-label="Visitar sitio de Universidad Nacional de Lanús"><img src="assets/img/clients/unla.png" alt="Universidad Nacional de Lanús" loading="lazy"></a>
-          <a href="https://b2blatam.com/" class="client-item" target="_blank" rel="noopener noreferrer" aria-label="Visitar sitio de B2BLatam"><img src="assets/img/clients/b2b.webp" alt="B2BLatam" loading="lazy"></a>
-          <a href="https://www.ua.es/" class="client-item" target="_blank" rel="noopener noreferrer" aria-label="Visitar sitio de Universidad de Alicante"><img src="assets/img/clients/ua.png" alt="Universidad de Alicante" loading="lazy"></a>
-          <a href="https://www.gstuasesor.com/" class="client-item" target="_blank" rel="noopener noreferrer" aria-label="Visitar sitio de GS Tu Asesor"><img src="assets/img/clients/gs-tu-asesor.png" alt="GS Tu Asesor - Productor Asesor de Seguros" loading="lazy"></a>
-        </div>
-      </section>
-
-      <!-- Solutions -->
-      <section class="section" id="soluciones" aria-labelledby="solutions-title">
-        <div class="container">
-          <div class="section-header">
-            <p class="section-title">Soluciones</p>
-            <h2 class="section-heading" id="solutions-title">Soluciones Tecnológicas</h2>
-            <p class="section-sub">Arquitecturas diseñadas para resolver desafíos reales de educación, comercio y desarrollo de software.</p>
-          </div>
-          <div class="solutions-grid">
-              <article class="solution-card">
-              <div class="solution-card-header">
-                <div class="solution-icon tint-dark">
-                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                <div class="contact-field">
+                  <label for="cf-msg">Contanos en dos líneas qué te gustaría mejorar</label>
+                  <textarea id="cf-msg" name="mensaje" rows="2" placeholder="Contanos brevemente tu situación actual"></textarea>
                 </div>
-                <span class="solution-tag tag-solid-dark">Sector Académico</span>
-              </div>
-              <h3>CogniBookIA</h3>
-              <p class="section-sub">Chatbot con arquitectura RAG alimentado por la bibliografía oficial de cada cátedra. Precisión académica garantizada.</p>
-            </article>
-
-            <article class="solution-card">
-              <div class="solution-card-header">
-                <div class="solution-icon tint-accent">
-                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="2" width="20" height="20" rx="2"/><path d="M6 6h.01M6 10h.01M6 14h.01M6 18h.01"/></svg>
-                </div>
-                <span class="solution-tag tag-solid-accent">Sector Comercial</span>
-              </div>
-              <h3>PyME-Assist</h3>
-              <p class="section-sub">Automatización de atención al cliente vía WhatsApp Business API con módulo transaccional y RAG para FAQ.</p>
-            </article>
-
-            <article class="solution-card">
-              <div class="solution-card-header">
-                <div class="solution-icon tint-primary">
-                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-                </div>
-                <span class="solution-tag tag-solid-primary">Software Factories</span>
-              </div>
-              <h3>Ingeniería Aumentada</h3>
-              <p class="section-sub">Capacitación in-company para transformar desarrolladores en orquestadores de agentes autónomos.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- Methodology -->
-      <section class="section methodology-section" id="metodologia" aria-labelledby="method-title">
-        <div class="container">
-          <div class="section-header center">
-            <p class="section-title">Metodología</p>
-            <h2 class="section-heading" id="method-title">Cómo trabajamos</h2>
-            <p class="section-sub" style="margin-left:auto;margin-right:auto;">Un proceso iterativo, ágil y centrado en resultados que garantiza la entrega de valor en cada etapa.</p>
-          </div>
-        </div>
-        <div class="container methodology-container">
-          <div class="timeline-track" aria-hidden="true"></div>
-          <div class="methodology-grid">
-            <div class="method-step">
-              <div class="method-step-icon-wrap">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-              </div>
-              <span class="method-step-label">PASO 01</span>
-              <h3>Diagnóstico</h3>
-              <p>Analizamos tu situación actual, identificamos oportunidades y definimos KPIs de éxito.</p>
+                <button type="submit" class="contact-submit">Enviar consulta →</button>
+                <p class="form-status" id="form-status" role="status" aria-live="polite" hidden></p>
+              </form>
             </div>
-            <div class="method-step">
-              <div class="method-step-icon-wrap">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-              </div>
-              <span class="method-step-label">PASO 02</span>
-              <h3>Estrategia</h3>
-              <p>Diseñamos una hoja de ruta personalizada alineada a tus objetivos de negocio.</p>
-            </div>
-            <div class="method-step">
-              <div class="method-step-icon-wrap">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-              </div>
-              <span class="method-step-label">PASO 03</span>
-              <h3>Implementación</h3>
-              <p>Ejecutamos con equipos multidisciplinarios, metodologías ágiles y entregas iterativas.</p>
-            </div>
-            <div class="method-step">
-              <div class="method-step-icon-wrap">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
-              </div>
-              <span class="method-step-label">PASO 04</span>
-              <h3>Optimización</h3>
-              <p>Medimos, aprendemos y escalamos. Mejora continua basada en datos reales.</p>
-            </div>
-          </div>
-        </div>
-      </section>
 
-      <!-- Metrics -->
-      <section class="section bg-dark" aria-labelledby="metrics-title">
-        <div class="container">
-          <div class="metrics-header">
-            <p class="section-title" style="color:rgb(73 162 255 / 85%)">Áreas de impacto</p>
-            <h2 class="section-heading" id="metrics-title" style="color:#fff;">Cómo generamos valor</h2>
-          </div>
-          <div class="metrics-grid">
-            <div class="metric-card">
-              <div class="metric-icon">
-                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#4A9B5E" stroke-width="1.5" stroke-linecap="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-              </div>
-              <p class="metric-label">Soluciones Implementadas</p>
-              <p class="metric-desc">Arquitecturas RAG, automatización comercial y capacitación en IA entregadas a organizaciones de educación y comercio.</p>
-            </div>
-            <div class="metric-card">
-              <div class="metric-icon">
-                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#4A9B5E" stroke-width="1.5" stroke-linecap="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-              </div>
-              <p class="metric-label">Automatización con IA</p>
-              <p class="metric-desc">Orquestación de agentes autónomos y procesamiento de lenguaje natural para optimizar procesos complejos.</p>
-            </div>
-            <div class="metric-card">
-              <div class="metric-icon">
-                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#4A9B5E" stroke-width="1.5" stroke-linecap="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-              </div>
-              <p class="metric-label">Capacitación Empresarial</p>
-              <p class="metric-desc">Programas intensivos diseñados para que cada hora invertida se traduzca en minutos ahorrados en el día a día.</p>
-            </div>
-            <div class="metric-card">
-              <div class="metric-icon">
-                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#4A9B5E" stroke-width="1.5" stroke-linecap="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-              </div>
-              <p class="metric-label">Consultoría Tecnológica</p>
-              <p class="metric-desc">Acompañamiento estratégico para que la adopción de IA sea sostenible y potencie el impacto del negocio.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Tech Stack -->
-      <section class="section" aria-labelledby="tech-title">
-        <div class="container">
-          <div class="section-header">
-            <p class="section-title">Tecnología</p>
-            <h2 class="section-heading" id="tech-title">Nuestro stack tecnológico</h2>
-            <p class="section-sub">Herramientas modernas y escalables para cada desafío.</p>
-          </div>
-          <div class="tech-grid">
-            <div class="tech-item"><img src="assets/img/tech/python.svg" alt="" width="20" height="20"><span>Python</span></div>
-            <div class="tech-item"><img src="assets/img/tech/fastapi.svg" alt="" width="20" height="20"><span>FastAPI</span></div>
-            <div class="tech-item"><img src="assets/img/tech/nodedotjs.svg" alt="" width="20" height="20"><span>Node.js</span></div>
-            <div class="tech-item"><img src="assets/img/tech/typescript.svg" alt="" width="20" height="20"><span>TypeScript</span></div>
-            <div class="tech-item"><img src="assets/img/tech/express.svg" alt="" width="20" height="20"><span>Express 5</span></div>
-            <div class="tech-item"><img src="assets/img/tech/postgresql.svg" alt="" width="20" height="20"><span>PostgreSQL 16</span></div>
-            <div class="tech-item"><img src="assets/img/tech/redis.svg" alt="" width="20" height="20"><span>Redis 7</span></div>
-            <div class="tech-item"><img src="assets/img/tech/chromadb.svg" alt="" width="20" height="20"><span>ChromaDB</span></div>
-            <div class="tech-item"><img src="assets/img/tech/prisma.svg" alt="" width="20" height="20"><span>Prisma 7</span></div>
-            <div class="tech-item"><img src="assets/img/tech/langchain.svg" alt="" width="20" height="20"><span>LangChain</span></div>
-            <div class="tech-item"><img src="assets/img/tech/langgraph.svg" alt="" width="20" height="20"><span>LangGraph</span></div>
-            <div class="tech-item"><img src="assets/img/tech/groq.svg" alt="" width="20" height="20"><span>Groq</span></div>
-            <div class="tech-item"><img src="assets/img/tech/huggingface.svg" alt="" width="20" height="20"><span>HuggingFace</span></div>
-            <div class="tech-item"><img src="assets/img/tech/pytorch.svg" alt="" width="20" height="20"><span>PyTorch</span></div>
-            <div class="tech-item"><img src="assets/img/tech/nextdotjs.svg" alt="" width="20" height="20"><span>Next.js 16</span></div>
-            <div class="tech-item"><img src="assets/img/tech/react.svg" alt="" width="20" height="20"><span>React 19</span></div>
-            <div class="tech-item"><img src="assets/img/tech/tailwindcss.svg" alt="" width="20" height="20"><span>Tailwind CSS 4</span></div>
-            <div class="tech-item"><img src="assets/img/tech/zustand.svg" alt="" width="20" height="20"><span>Zustand 5</span></div>
-            <div class="tech-item"><img src="assets/img/tech/docker.svg" alt="" width="20" height="20"><span>Docker</span></div>
-            <div class="tech-item"><img src="assets/img/tech/nginx.svg" alt="" width="20" height="20"><span>nginx</span></div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Awards -->
-      <section class="section bg-gray" aria-labelledby="awards-title">
-        <div class="container">
-          <div class="section-header center">
-            <p class="section-title">Reconocimientos</p>
-            <h2 class="section-heading" id="awards-title">Premios y certificaciones</h2>
-          </div>
-          <div class="award-card">
-            <span class="section-sub">Reconocimiento Internacional</span>
-            <h3 class="section-sub">CognibookIA presentado en España</h3>
-            <p class="section-sub">Nuestro proyecto CognibookIA, una plataforma de IA soberana para la educación universitaria basada en RAG, fue presentado en el Congreso Internacional de Educación y Conocimiento de la Universidad de Alicante.</p>
-            <a href="https://www.linkedin.com/posts/gustavo-hernan-siciliano_educaciaejn-cooperaciaejn-unla-activity-7470925528321904640-ztin" target="_blank" rel="noopener noreferrer" class="btn-primary btn-blue">
-              Ver publicación en LinkedIn
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <!-- Casos de Éxito -->
-      <section class="section" id="casos-de-exito" aria-labelledby="casos-title">
-        <div class="container">
-          <div class="section-header center">
-            <p class="section-title">Casos de Éxito</p>
-            <h2 class="section-heading" id="casos-title">Resultados que transforman</h2>
-            <p class="section-sub" style="margin-left:auto;margin-right:auto;">Historias reales de organizaciones que potenciaron su negocio con datos e inteligencia artificial.</p>
-          </div>
-          <div class="casos-grid">
-            <article class="caso-card">
-              <div class="caso-tags">
-                <span class="caso-tag tag-outline-accent">Capacitación</span>
-                <span class="caso-tag tag-outline-primary">IA Aplicada</span>
-              </div>
-              <h3>De la teoría a la automatización real</h3>
-              <p class="caso-client"><strong>B2BLatam</strong></p>
-              <div class="caso-body-short">
-                <ul>
-                  <li>Programa intensivo de capacitación en IA con enfoque práctico</li>
-                  <li>Prompting estratégico, Microsoft Copilot y herramientas 2026</li>
-                  <li>Participantes detectaron oportunidades de automatización en tiempo real</li>
-                </ul>
-              </div>
-              <div class="caso-body-full">
-                <p>Junto al equipo de B2BLatam, finalizamos un programa intensivo de capacitación en IA diseñado con un único norte: que cada hora invertida se traduzca en minutos ahorrados en el día a día.</p>
-                <p>Durante tres encuentros prácticos, fuimos mucho más allá de los conceptos teóricos. Nos metimos de lleno en <strong>prompting estratégico y fundamentos sólidos</strong>, el ecosistema de herramientas clave para este 2026 y <strong>Microsoft Copilot</strong> aplicado a escenarios reales de negocio.</p>
-                <p>Lo más valioso fue ver a los participantes detectar, en tiempo real, oportunidades concretas para optimizar procesos complejos y automatizar tareas repetitivas. El éxito de una capacitación no se mide en horas dictadas, sino en los cambios que el equipo implementa desde el día uno.</p>
-                <p>Un agradecimiento enorme a <strong>Florencia Bernini</strong> y <strong>Daniel Segovia</strong> por confiar en nosotros para este proceso, y a todo el equipo de B2BLatam por la energía y el nivel de participación.</p>
-              </div>
-              <button class="caso-toggle">Ver más</button>
-            </article>
-
-            <article class="caso-card">
-              <div class="caso-tags">
-                <span class="caso-tag tag-outline-dark">Educación</span>
-                <span class="caso-tag tag-outline-primary">RAG</span>
-                <span class="caso-tag tag-outline-accent">IA Soberana</span>
-              </div>
-              <h3>IA soberana para la educación universitaria</h3>
-              <p class="caso-client"><strong>UNLa — Universidad Nacional de Lanús</strong></p>
-              <div class="caso-body-short">
-                <ul>
-                  <li>Proyecto con RAG AI para plataforma educativa universitaria</li>
-                  <li>Presentado en el Congreso Internacional de Educación y Conocimiento (Alicante, España)</li>
-                  <li>Cooperación con universidades de España, México, Uruguay, Italia y Costa Rica</li>
-                </ul>
-              </div>
-              <div class="caso-body-full">
-                <p>La UNLa estuvo presente en el <strong>Congreso Internacional de Educación y Conocimiento</strong> en la Universidad de Alicante, España, presentando un proyecto de investigación y desarrollo que utiliza <strong>RAG AI</strong> para generar una plataforma educativa de IA soberana.</p>
-                <p>El proyecto se llama <strong>Cognibookia</strong> y ya está en etapa de testeo en ambiente real. Este desarrollo se confeccionó en el marco de Sicilia Labs Tech con el apoyo del Departamento de Desarrollo Productivo y Tecnológico en UNLa.</p>
-                <p>Confiamos en que la cooperación en la investigación y desarrollo por parte de docentes, estudiantes y universidades es fundamental para el crecimiento y generación de conocimiento.</p>
-              </div>
-              <button class="caso-toggle">Ver más</button>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- Team -->
-      <section class="section bg-gray" aria-labelledby="team-title" id="equipo">
-        <div class="container">
-          <div class="section-header">
-            <p class="section-title">Equipo</p>
-            <h2 class="section-heading" id="team-title">Conoce a los fundadores</h2>
-            <p class="section-sub">Profesionales apasionados por la tecnología y los resultados.</p>
-          </div>
-          <div class="team-grid">
-            <article class="team-card">
-              <div class="team-avatar" aria-hidden="true">
-              <img src="assets/img/team/gustavo-siciliano.png" alt="Gustavo Siciliano" loading="lazy" width="128" height="128" style="width: 64px; height: 64px; border-radius: 50%; object-fit: cover; object-position: top;" />              </div>
-              <h3>Gustavo Siciliano</h3>
-              <p class="team-role">Fundador &amp; CEO</p>
-              <p class="team-bio">Ingeniero de software con más de 15 años de trayectoria liderando equipos de ingeniería en startups y multinacionales. Como director académico y especialista en arquitectura de IA aplicada, diseña estrategias tecnológicas robustas que transforman procesos de negocio en soluciones eficientes y escalables.</p>
-              <a href="mailto:gussiciliano@gmail.com" class="team-link">
-                <span>gussiciliano@gmail.com</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-              </a>
-            </article>
-            <article class="team-card">
-              <div class="team-avatar" aria-hidden="true">
-                <img src="assets/img/team/julian-tomczak.png" alt="Julian Tomczak" loading="lazy" width="128" height="128" style="width: 64px; height: 64px; border-radius: 50%; object-fit: cover; object-position: top;" /> 
-              </div>
-              <h3>Julian Tomczak</h3>
-              <p class="team-role">Co-fundador</p>
-              <p class="team-bio">Especialista en desarrollo Full Stack y arquitectura de software. Con un enfoque riguroso en ingeniería de sistemas, optimización de APIs y escalabilidad, garantiza que cada integración de IA y automatización cuente con una infraestructura sólida, segura y lista para producción.</p>
-              <a href="mailto:julianstomczak@gmail.com" class="team-link">
-                <span>julianstomczak@gmail.com</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-              </a>
-            </article>
-            <article class="team-card">
-              <div class="team-avatar" aria-hidden="true">
-                <img src="assets/img/team/ezequiel-bonino.png" alt="Ezequiel Bonino" loading="lazy" width="128" height="128" style="width: 64px; height: 64px; border-radius: 50%; object-fit: cover; object-position: top;" />
-              </div>
-              <h3>Ezequiel Bonino</h3>
-              <p class="team-role">Co-fundador</p>
-              <p class="team-bio">Desarrollador enfocado en la automatización de procesos e implementación práctica de soluciones digitales. Gracias a su sólida capacidad técnica y su perfil docente, se destaca por traducir requisitos complejos en software funcional, facilitando la adopción tecnológica en equipos de trabajo.</p>
-              <a href="mailto:ezequieldbo25@gmail.com" class="team-link">
-                <span>ezequieldbo25@gmail.com</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-              </a>
-            </article>
-            <article class="team-card">
-              <div class="team-avatar" aria-hidden="true">
-                <img src="assets/img/team/valentina-vargas.png" alt="Valentina Vargas" loading="lazy" width="128" height="128" style="width: 64px; height: 64px; border-radius: 50%; object-fit: cover; object-position: top;" />
-              </div>
-              <h3>Valentina Vargas</h3>
-              <p class="team-role">Co-fundadora</p>
-              <p class="team-bio">Desarrolladora Full Stack especializada en desarrollo web moderno y automatizaciones orientadas al usuario. Su enfoque combina la agilidad técnica con el diseño de interfaces (UX/UI), asegurando que las soluciones de software de la consultora no solo sean potentes en el backend, sino también intuitivas y fluidas para el cliente final.</p>
-              <a href="mailto:valentinarociobelen11@gmail.com" class="team-link">
-                <span>valentinarociobelen11@gmail.com</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-              </a>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- Final CTA -->
-      <section class="final-cta" id="contacto" aria-labelledby="cta-title">
-        <div class="final-cta-inner">
-          <p>¿Listo para transformar tu negocio?</p>
-          <h2 id="cta-title">Hablemos de tu próximo proyecto</h2>
-          <div class="cta-actions">
-            <a href="https://calendly.com/gussiciliano/30min" class="btn-primary" target="_blank" rel="noopener noreferrer">
-              Charlemos
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-            </a>
-            <a href="empresa.html" class="btn-outline">
-              Conoce más
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-            </a>
           </div>
         </div>
       </section>
@@ -602,47 +890,39 @@
   </main>
 
   <!-- Footer -->
-  <footer class="footer" aria-label="Pie de página">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <div class="logo-wrap">
-            <img src="assets/img/full-logo-dark.png" alt="Sicilia Labs" width="180" height="55">
+  <footer class="site-footer" aria-label="Pie de página">
+    <div class="site-footer-inner">
+      <div class="site-footer-grid">
+        <div class="site-footer-brand">
+          <a href="index.html" class="site-footer-logo">sicilialabs<span class="site-footer-logo-ext">.tech</span></a>
+          <p>Software a medida, automatización e IA aplicada para PyMEs y organizaciones.</p>
+          <div class="site-footer-links">
+            <a href="mailto:gussiciliano@gmail.com">gussiciliano@gmail.com</a>
+            <a href="https://www.linkedin.com/company/sicilia-labs-tech/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           </div>
-          <p>Ingeniería y arquitectura en inteligencia artificial aplicada. Transformamos la educación, el comercio y el desarrollo de software con orquestación de agentes autónomos.</p>
-          <a href="mailto:gussiciliano@gmail.com" class="footer-email">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 7L2 7"/></svg>
-            gussiciliano@gmail.com
-          </a>
         </div>
-        <div class="footer-col">
-          <p class="footer-col-title">Navegación</p>
-          <a href="empresa.html">Empresa</a>
+        <div class="site-footer-col">
+          <p class="site-footer-col-title">Navegación</p>
           <a href="#soluciones">Servicios</a>
-          <a href="#metodologia">Metodología</a>
-          <a href="#casos-de-exito">Casos de Éxito</a>
-          <a href="#equipo">Equipo</a>
+          <a href="#casos-de-exito">Proyectos</a>
+          <a href="#metodologia">Cómo trabajamos</a>
+          <a href="empresa.html">Sobre nosotros</a>
           <a href="#contacto">Contacto</a>
         </div>
-        <div class="footer-col">
-          <p class="footer-col-title">Contacto</p>
-          <a href="mailto:gussiciliano@gmail.com">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 7L2 7"/></svg>
-            Correo
-          </a>
-          <a href="https://www.linkedin.com/company/sicilia-labs-tech/" aria-label="LinkedIn de Sicilia Labs" target="_blank" rel="noopener noreferrer">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-            LinkedIn
-          </a>
+        <div class="site-footer-col">
+          <p class="site-footer-col-title">Soluciones</p>
+          <a href="proyecto-crm.html">CRM Comercial</a>
+          <a href="proyecto-erp.html">ERP Operativo</a>
+          <a href="https://calendly.com/gussiciliano/30min" target="_blank" rel="noopener noreferrer">Agendar charla</a>
         </div>
       </div>
-      <div class="footer-bottom">
-        <p>&copy; 2026 Sicilia Labs. Todos los derechos reservados.</p>
-        <img src="assets/img/Logo del Polo IT trasparencia.avif" alt="Polo IT" height="30" class="footer-polo-logo">
+      <div class="site-footer-bottom">
+        <p>&copy; 2026 Sicilia Labs Tech · Buenos Aires, Argentina.</p>
       </div>
     </div>
   </footer>
 
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/particles.js?v=2"></script>
+  <script src="assets/js/main.js?v=8"></script>
 </body>
 </html>
