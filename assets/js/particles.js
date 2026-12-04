@@ -2,18 +2,18 @@
   'use strict';
 
   /* ── Configuración ── */
-  var LOGO_SRC = 'assets/img/logo-sicilia.svg';
-  var COLORS = [ // desktop (>=900px): colores claros con mayor presencia (pesos que suman 1)
-    { c: 'rgba(235, 244, 255, 0.8)', w: 0.45 },
-    { c: 'rgba(147, 197, 253, 0.72)', w: 0.4 },
-    { c: 'rgba(74, 222, 128, 0.65)', w: 0.15 }
+  var LOGO_SRC = 'assets/img/brand/logo-sicilia.svg';
+  var COLORS = [ // desktop (>=900px): tonos de marca con mayor presencia (pesos que suman 1)
+    { c: 'rgba(96, 165, 250, 0.96)', w: 0.4 },
+    { c: 'rgba(56, 189, 248, 0.92)', w: 0.35 },
+    { c: 'rgba(147, 197, 253, 0.88)', w: 0.25 }
   ];
   var COLORS_SMALL = [ // <900px: logo arriba del texto → mayor opacidad y brillo
-    { c: 'rgba(240, 247, 255, 0.92)', w: 0.45 },
-    { c: 'rgba(147, 197, 253, 0.88)', w: 0.4 },
-    { c: 'rgba(74, 222, 128, 0.82)', w: 0.15 }
+    { c: 'rgba(96, 165, 250, 0.92)', w: 0.4 },
+    { c: 'rgba(56, 189, 248, 0.88)', w: 0.35 },
+    { c: 'rgba(147, 197, 253, 0.85)', w: 0.25 }
   ];
-  var COUNT_DESKTOP = 1500, COUNT_TABLET = 1000, COUNT_MOBILE = 850;
+  var COUNT_DESKTOP = 3400, COUNT_TABLET = 1300, COUNT_MOBILE = 1100;
   var MOBILE_BP = 900;                  // tablet/mobile: hasta 900px (mismo breakpoint que el CSS)
   var TABLET_BP = 600;                  // rango tablet: 600–899px
   var SAMPLE_STEP = 2;                  // muestreo: 1 pixel cada N (más nítido)
@@ -50,7 +50,7 @@
   }
 
   function targetCount() {
-    // 1500 desktop / 1000 tablet / 850 mobile
+    // 3400 desktop / 1300 tablet / 1100 mobile
     if (window.innerWidth >= MOBILE_BP) return COUNT_DESKTOP;
     if (window.innerWidth >= TABLET_BP) return COUNT_TABLET;
     return COUNT_MOBILE;
@@ -104,15 +104,13 @@
       cx = width * 0.72;
       cy = height * 0.5;
     } else if (width >= TABLET_BP) {
-      // tablet (600–899px): 280px, centrado arriba en el espacio reservado por CSS
-      logoW = 280;
+      logoW = 200;
       cx = width * 0.5;
-      cy = 115; // centro fijo a 115px del tope (dentro del padding-top de 220px)
+      cy = 130;
     } else {
-      // mobile (<600px): 220px, centrado arriba en el espacio reservado por CSS
-      logoW = 220;
+      logoW = 175;
       cx = width * 0.5;
-      cy = 102; // centro fijo a 102px del tope (dentro del padding-top de 195px)
+      cy = 117;
     }
     var logoH = logoW / aspect;
     return { x: cx - logoW / 2, y: cy - logoH / 2, w: logoW, h: logoH };
@@ -135,12 +133,19 @@
     var small = width < MOBILE_BP;
     var step = small ? 1 : SAMPLE_STEP;
     var alphaMin = small ? 45 : 128;
-    var jit = small ? 0.5 : 1.5; // jitter de relleno más apretado en <900px
+    var jit = small ? 0.5 : 0.7; // jitter de relleno más apretado en <900px
     var pts = [];
+    function opaque(x, y) {
+      if (x < 0 || y < 0 || x >= sw || y >= sh) return false;
+      return data[(y * sw + x) * 4 + 3] > alphaMin;
+    }
+    var R = 2;
     for (var y = 0; y < sh; y += step) {
       for (var x = 0; x < sw; x += step) {
-        if (data[(y * sw + x) * 4 + 3] > alphaMin) { // alfa > umbral = forma del logo
-          pts.push({ x: fit.x + x, y: fit.y + y });
+        if (opaque(x, y)) { // alfa > umbral = forma del logo
+          var hot = opaque(x - R, y) && opaque(x + R, y) && opaque(x, y - R) && opaque(x, y + R) &&
+            opaque(x - R, y - R) && opaque(x + R, y - R) && opaque(x - R, y + R) && opaque(x + R, y + R);
+          pts.push({ x: fit.x + x, y: fit.y + y, hot: hot });
         }
       }
     }
@@ -156,7 +161,7 @@
     // si el logo muestreó menos puntos, relleno con jitter
     while (pts.length < count) {
       var p = pts[Math.floor(Math.random() * pts.length)];
-      pts.push({ x: p.x + rand(-jit, jit), y: p.y + rand(-jit, jit) });
+      pts.push({ x: p.x + rand(-jit, jit), y: p.y + rand(-jit, jit), hot: p.hot });
     }
     return pts;
   }
@@ -164,14 +169,15 @@
   /* ── Crear partículas: arranque aleatorio, destino = píxel del logo ── */
   function buildParticles() {
     var targets = sampleTargets(targetCount());
-    var minSize = width < MOBILE_BP ? 1.4 : 1.2; // nitidez extra en <900px
+    var minSize = width < MOBILE_BP ? 1.6 : 1.65;
+    var maxSize = width < MOBILE_BP ? 2.4 : 2.5;
     particles = targets.map(function (t) {
       return {
         x: rand(0, width), y: rand(0, height),   // posición inicial aleatoria
         tx: t.x, ty: t.y,                        // destino (píxel del logo)
         ease: rand(EASE_MIN, EASE_MAX),          // easing suave y variable
-        size: rand(minSize, 2.1),                // 1.2–2.1px desktop, 1.4–2.1px chicas
-        color: pickColor()                       // rgba con alfa incluido
+        size: rand(minSize, maxSize),
+        color: t.hot ? 'rgba(224, 242, 254, 0.95)' : pickColor()
       };
     });
   }
