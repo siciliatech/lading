@@ -1,13 +1,18 @@
 # SiCiLIA — Landing para GitHub Pages
 
-Landing page estática y responsive para la startup de desarrollo de software con IA: SiCiLIA. Incluye diseño moderno, tema oscuro/claro, secciones de servicios, proceso, testimonios y un CTA de contacto.
+Landing page estática y responsive para la startup de desarrollo de software con IA: SiCiLIA. Incluye diseño moderno, casos de éxito, proceso de trabajo y un CTA de contacto.
 
 ## Estructura
 
 - `index.html` — página principal
+- `proyecto-erp.html` / `proyecto-crm.html` — páginas de detalle de cada producto
 - `assets/css/styles.css` — estilos
-- `assets/js/main.js` — interacción (menú móvil, tema, smooth scroll)
-- `assets/img/` — logo, favicon y Open Graph
+- `assets/js/main.js` — interacción (menú móvil, carrusel, modal de resumen, formulario, lightbox con zoom)
+- `assets/js/particles.js` — partículas del hero (canvas)
+- `assets/img/brand/` — logo, favicon y logo de Polo IT
+- `assets/img/clients/` — logos de clientes
+- `assets/img/projects/` — portadas de casos de éxito
+- `assets/img/erp/` y `assets/img/crm/` — capturas de las páginas de detalle
 - `.github/workflows/pages.yml` — deploy automático a GitHub Pages
 
 ## Cómo desplegar en GitHub Pages
@@ -25,8 +30,8 @@ La URL final tendrá la forma:
 
 - Texto y secciones: edita `index.html`.
 - Paleta/estilos: ajusta variables CSS en `assets/css/styles.css`.
-- Logo y OG image: reemplaza archivos en `assets/img/` (conserva los nombres o actualiza rutas en `index.html`).
-- Contacto: actualiza el mail del CTA en la sección "Contacto".
+- Imágenes: reemplaza los archivos en `assets/img/` (conserva los nombres o actualiza las rutas en los HTML).
+- Contacto: el formulario usa Web3Forms (`WEB3FORMS_KEY` en `main.js`) con fallback a `mailto:`.
 
 ## Previsualización local (opcional)
 
@@ -41,7 +46,6 @@ Luego abre `http://localhost:8000` en tu navegador y navega a `index.html` si no
 
 ## Notas
 
-- El sitio es 100% estático. Si necesitas un formulario con backend, puedes usar servicios como Formspree o soluciones serverless.
-- El tema claro/oscuro se recuerda con `localStorage` y respeta la preferencia del sistema.
----
-© SiCiLIA. Todos los derechos reservados.
+- El sitio es 100% estático.
+- No usa framework ni bundler: HTML + CSS + JS vanilla.
+- © SiCiLIA. Todos los derechos reservados.

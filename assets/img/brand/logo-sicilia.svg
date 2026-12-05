@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 460" width="520" height="460" role="img" aria-label="Logo Sicilia">
+  <defs>
+    <!--
+      Contorno principal de la nube con punta de globo de diálogo.
+      Construido con arcos circulares perfectos (A) para lograr curvas suaves y limpias.
+    -->
+    <path
+      id="cloud-contour"
+      d="M 336 492
+         L 250 388
+         A 62 62 0 0 1 155 372
+         A 92 92 0 1 1 90 200
+         A 76 76 0 0 1 210 138
+         A 88 88 0 0 1 370 168
+         A 84 84 0 0 1 464 295
+         A 78 78 0 0 1 354 405
+         Z"
+    />
+
+    <!--
+      Estructura interna de nodos conectados.
+      Alineada matemáticamente a 45° y 0° con el vértice inferior (242, 324)
+      y el nodo superior (242, 216) compartiendo el mismo eje vertical.
+    -->
+    <path
+      id="network-lines"
+      d="M 170 252
+         L 242 324
+         L 296 270
+         L 368 270
+         M 242 216
+         L 296 270"
+    />
+
+    <!--
+      Máscara para la nube: mantiene visibles únicamente los dos bordes de 2.5px
+      y hace transparente el interior del trazo (21px) y el centro de la nube.
+    -->
+    <mask id="cloud-mask" maskUnits="userSpaceOnUse" x="-50" y="0" width="600" height="600">
+      <use
+        href="#cloud-contour"
+        fill="none"
+        stroke="#ffffff"
+        stroke-width="26"
+        stroke-linejoin="round"
+        stroke-linecap="round"
+      />
+      <use
+        href="#cloud-contour"
+        fill="none"
+        stroke="#000000"
+        stroke-width="21"
+        stroke-linejoin="round"
+        stroke-linecap="round"
+      />
+    </mask>
+
+    <!--
+      Máscara para los conectores: deja solo los bordes de 2.5px, vacía el interior
+      de las líneas (8px) y recorta el área interior de los 3 círculos para que
+      también sean completamente transparentes.
+    -->
+    <mask id="network-mask" maskUnits="userSpaceOnUse" x="-50" y="0" width="600" height="600">
+      <use
+        href="#network-lines"
+        fill="none"
+        stroke="#ffffff"
+        stroke-width="13"
+        stroke-linejoin="round"
+        stroke-linecap="round"
+      />
+      <use
+        href="#network-lines"
+        fill="none"
+        stroke="#000000"
+        stroke-width="8"
+        stroke-linejoin="round"
+        stroke-linecap="round"
+      />
+      <!-- Recorte transparente para el interior de cada nodo circular -->
+      <circle cx="170" cy="252" r="25" fill="#000000" />
+      <circle cx="242" cy="216" r="25" fill="#000000" />
+      <circle cx="368" cy="270" r="25" fill="#000000" />
+    </mask>
+  </defs>
+
+  <!-- Grupo centrado dentro del viewBox (0 0 520 460) -->
+  <g transform="translate(8, -65)">
+    <!-- 1. Contorno doble de la nube (100% transparente por dentro) -->
+    <g id="cloud-bubble">
+      <use
+        href="#cloud-contour"
+        fill="none"
+        stroke="#000000"
+        stroke-width="26"
+        stroke-linejoin="round"
+        stroke-linecap="round"
+        mask="url(#cloud-mask)"
+      />
+    </g>
+
+    <!-- 2. Icono interno de circuito / nodos (100% transparente por dentro) -->
+    <g id="network-icon">
+      <use
+        href="#network-lines"
+        fill="none"
+        stroke="#000000"
+        stroke-width="13"
+        stroke-linejoin="round"
+        stroke-linecap="round"
+        mask="url(#network-mask)"
+      />
+
+      <!-- Nodos circulares sin relleno, solo borde negro uniforme de 2.5px -->
+      <circle cx="170" cy="252" r="25" fill="none" stroke="#000000" stroke-width="2.5" />
+      <circle cx="242" cy="216" r="25" fill="none" stroke="#000000" stroke-width="2.5" />
+      <circle cx="368" cy="270" r="25" fill="none" stroke="#000000" stroke-width="2.5" />
+    </g>
+  </g>
+</svg>
